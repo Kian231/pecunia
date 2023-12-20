@@ -10,7 +10,11 @@
 </head>
 <body>
 
+<div class="navbar">
+    <header>
 
+    </header>
+</div>
 
 </body>
 </html>

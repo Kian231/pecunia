@@ -5,14 +5,15 @@
 body {
     margin: 0;
     display: flex;
+    color: whitesmoke;
 }
 
 main {
     flex-grow: 1;
 }
 
-.topheader {
-    height: 200px;
-    background-color: black;
+.navbar {
+    height: 90px;
+    background-color: #2140ad;
     width: 100vw;
 }

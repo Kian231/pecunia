@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    font-family: Verdana, sans-serif;
+    font-size: 18px;
+    background-color: #1a202c;
+}
+
+main {
+    flex-grow: 1;
+}
+
+.topheader {
+    height: 200px;
+    background-color: black;
+    width: 100vw;
+}

@@ -12,7 +12,7 @@
 
 <div class="navbar">
     <header>
-
+        <h1>Geldwijzer</h1>
     </header>
 </div>
 

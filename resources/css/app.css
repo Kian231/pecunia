@@ -6,10 +6,16 @@ body {
     margin: 0;
     display: flex;
     color: whitesmoke;
+
 }
 
 main {
     flex-grow: 1;
+}
+
+h1 {
+    font-family: Verdana, sans-serif;
+    margin-left: 20px;
 }
 
 .navbar {

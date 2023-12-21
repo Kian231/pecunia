@@ -4,9 +4,8 @@
 
 body {
     margin: 0;
-    display: flex;
     color: whitesmoke;
-
+    background-image: url("/public/plaatjes/layered-peaks-haikei.svg");
 }
 
 main {
@@ -19,7 +18,98 @@ h1 {
 }
 
 .navbar {
+    display: flex;
     height: 90px;
     background-color: #2140ad;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 90px;
     width: 100vw;
+    margin-right: 40px;
+    padding: 10px;
+}
+
+.custom-button {
+    background-color: #fff;
+    color: black;
+    padding: 10px 20px;
+    border: 2px solid #2140ad;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Verdana, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-right: 15px;
+}
+
+.custom-button:hover {
+    background-color: #153194;
+    color: #fff;
+}
+
+.textbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 290px;
+    height: 400px;
+    color: black;
+    margin-right: 15px;
+}
+
+.photobox {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 650px;
+    height: 400px;
+    color: black;
+    margin-left: 15px;
+}
+
+.examplebox{
+    display: flex;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 25px;
+    justify-content: center;
+    align-items: center;
+    width: 850px;
+    height: 420px;
+    color: black;
+    margin: 50px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    margin-top: 25px;
+}
+
+.boxes2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.centerbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

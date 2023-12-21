@@ -11,9 +11,32 @@
 <body>
 
 <div class="navbar">
-    <header>
+    <header class="logo">
         <h1>Geldwijzer</h1>
     </header>
+    <div class="nav-buttons">
+        <button
+        <a href="/resources/views/welcome.blade.php" class="custom-button">Inloggen</a></button>
+        <button
+        <a href="/resources/views/welcome.blade.php" class="custom-button">Registreren</a></button>
+    </div>
+</div>
+<div>
+    <div class="boxes2">
+        <div class="boxes">
+            <div class="textbox">
+                <h2>Textbox</h2>
+            </div>
+            <div class="photobox">
+                <h2>Photobox</h2>
+            </div>
+        </div>
+    </div>
+    <div class="centerbox">
+        <div class="examplebox">
+            <h2>Voorbeeldbox</h2>
+        </div>
+    </div>
 </div>
 
 </body>

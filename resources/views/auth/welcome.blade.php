@@ -4,5 +4,4 @@
 
 @section("content")
 
-<h2>joehoe</h2>
 @endsection

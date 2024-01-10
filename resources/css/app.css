@@ -96,7 +96,7 @@ body::-webkit-scrollbar-thumb {
     margin-left: 15px;
 }
 
-.examplebox{
+.examplebox {
     display: flex;
     box-sizing: border-box;
     border: 1px solid black;

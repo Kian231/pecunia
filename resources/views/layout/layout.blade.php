@@ -20,7 +20,7 @@
         <button
         <a href="/resources/views/auth/welcome.blade.php" class="custom-button">Registreren</a></button>
     </div>
-
+</div>
 @yield('content')
 </body>
 </html>

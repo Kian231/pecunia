@@ -32,7 +32,6 @@ class SavingController extends Controller
         $Saving = new Saving();
         $Saving->title = $request->name;
         $Saving->description = $request->description;
-        $Saving->active =$request->active;
         $Saving->save();
     }
 

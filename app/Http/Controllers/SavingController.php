@@ -29,7 +29,11 @@ class SavingController extends Controller
      */
     public function store(StoreSavingRequest $request)
     {
-        //
+        $Saving = new Saving();
+        $Saving->title = $request->name;
+        $Saving->description = $request->description;
+        $Saving->active =$request->active;
+        $Saving->save();
     }
 
     /**
@@ -61,6 +65,7 @@ class SavingController extends Controller
      */
     public function destroy(Saving $saving)
     {
-        //
+        $saving->delete();
+        return redirect('//savings');
     }
 }

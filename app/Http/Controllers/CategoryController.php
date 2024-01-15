@@ -29,7 +29,10 @@ class CategoryController extends Controller
      */
     public function store(StoreCategoryRequest $request)
     {
-        //
+        $Category = new Category();
+        $Category->title = $request->name;
+        $Category->description = $request->description;
+        $Category->save();
     }
 
     /**

@@ -13,9 +13,7 @@ class CategoryController extends Controller
      */
     public function index()
     {
-        return view('/Categories/index')->with([
-            'Categories' => Category::all(),
-        ]);
+        return view('/Categories/index');
     }
 
     /**
@@ -23,7 +21,7 @@ class CategoryController extends Controller
      */
     public function create()
     {
-        //
+        return view('/Categories/create');
     }
 
     /**
@@ -31,10 +29,11 @@ class CategoryController extends Controller
      */
     public function store(StoreCategoryRequest $request)
     {
-        $Category = new Category();
-        $Category->title = $request->name;
-        $Category->description = $request->description;
-        $Category->save();
+        $category = new Category();
+        $category->title = $request->name;
+        $category->description = $request->description;
+        $category->save();
+        return redirect('/Categories/index');
     }
 
     /**
@@ -50,7 +49,7 @@ class CategoryController extends Controller
      */
     public function edit(Category $category)
     {
-        //
+        return view('/Categories/edit');
     }
 
     /**
@@ -58,7 +57,10 @@ class CategoryController extends Controller
      */
     public function update(UpdateCategoryRequest $request, Category $category)
     {
-        //
+        $category->title = $request->title;
+        $category->description = $request->description;
+        $category->save();
+        return redirect('/Categories/index');
     }
 
     /**
@@ -66,6 +68,7 @@ class CategoryController extends Controller
      */
     public function destroy(Category $category)
     {
-        //
+        $category->delete();
+        return redirect('/Categories/index');
     }
 }

@@ -16,9 +16,9 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('/auth/welcome');
 });
-Route::get('/Categories/index', function () {
-    return view('/Categories/index');
-});
-Route::get('/Savings/index', function () {
-    return view('/Savings/index');
-});
+
+Route::resources([
+    'Categories' => \App\Http\Controllers\CategoryController::class,
+    'Savings'=> \App\Http\Controllers\SavingController::class,
+    'Transactions'=> \App\Http\Controllers\TransactionController::class,
+]);

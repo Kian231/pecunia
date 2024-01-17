@@ -29,10 +29,7 @@ class SavingController extends Controller
      */
     public function store(StoreSavingRequest $request)
     {
-        $Saving = new Saving();
-        $Saving->title = $request->name;
-        $Saving->description = $request->description;
-        $Saving->save();
+        //
     }
 
     /**

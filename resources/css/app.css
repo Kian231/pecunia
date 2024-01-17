@@ -5,7 +5,7 @@
 body {
     margin: 0;
     color: whitesmoke;
-    background-image: url("/public/plaatjes/layered-peaks-haikei.svg");
+    background-image: url("/public/plaatjes/layered-waves-haikei.svg");
 }
 
 main {
@@ -103,7 +103,7 @@ body::-webkit-scrollbar-thumb {
     border-radius: 25px;
     justify-content: center;
     align-items: center;
-    width: 850px;
+    width: 973px;
     height: 420px;
     color: black;
     margin: 50px;

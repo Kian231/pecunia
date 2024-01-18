@@ -6,7 +6,7 @@
 
     <div class="snel">
         <a href="/Categories">Category</a><br>
-        <a href="/Savings/index">Savings</a>
+        <a href="/Savings">Savings</a>
     </div>
     <div>
         <div class="boxes2">

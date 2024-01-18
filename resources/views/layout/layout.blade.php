@@ -16,9 +16,9 @@
     </header>
     <div class="nav-buttons">
         <button
-        <a href="/resources/views/auth/welcome.blade.php" class="custom-button">Inloggen</a></button>
+        <a href="/resources/views/auth/registreren.blade.php" class="custom-button">Inloggen</a></button>
         <button
-        <a href="/resources/views/auth/welcome.blade.php" class="custom-button">Registreren</a></button>
+        <a href="/resources/views/auth/registreren.blade.php" class="custom-button">Registreren</a></button>
     </div>
 </div>
 @yield('content')

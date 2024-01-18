@@ -3,5 +3,7 @@
 @section('title', 'Inloggen')
 
 @section('content')
-    
+
+
+
 @endsection

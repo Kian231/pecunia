@@ -13,7 +13,7 @@ class TransactionController extends Controller
      */
     public function index()
     {
-        //
+        return view('/Transactions/index');
     }
 
     /**
@@ -21,7 +21,7 @@ class TransactionController extends Controller
      */
     public function create()
     {
-        //
+        return view('/Transactions/create');
     }
 
     /**
@@ -29,7 +29,11 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
-        //
+        $transaction = new Transaction();
+        $transaction->title = $request->name;
+        $transaction->description = $request->description;
+        $transaction->save();
+        return redirect('/Transactions/index');
     }
 
     /**
@@ -45,7 +49,7 @@ class TransactionController extends Controller
      */
     public function edit(Transaction $transaction)
     {
-        //
+        return view('/Transactions/edit');
     }
 
     /**
@@ -53,7 +57,10 @@ class TransactionController extends Controller
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
-        //
+        $transaction->title = $request->title;
+        $transaction->description = $request->description;
+        $transaction->save();
+        return redirect('/Transactions/index');
     }
 
     /**
@@ -61,6 +68,7 @@ class TransactionController extends Controller
      */
     public function destroy(Transaction $transaction)
     {
-        //
+        $transaction->delete();
+        return redirect('/Transactions/index');
     }
 }

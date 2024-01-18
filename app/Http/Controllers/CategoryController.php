@@ -31,9 +31,8 @@ class CategoryController extends Controller
     {
         $category = new Category();
         $category->title = $request->name;
-        $category->description = $request->description;
         $category->save();
-        return redirect('/Categories/index');
+        return redirect('/Categories');
     }
 
     /**

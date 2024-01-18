@@ -131,3 +131,10 @@ body::-webkit-scrollbar-thumb {
     height: 100px;
     width: 400px;
 }
+
+.categorytext {
+    color: black;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}

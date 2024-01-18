@@ -4,4 +4,7 @@
 
 @section("content")
 
+    @foreach($Categories as $Category)
+{{$Category->id}} | {{$Category->title}}
+    @endforeach
 @endsection

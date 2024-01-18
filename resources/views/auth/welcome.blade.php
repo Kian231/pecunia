@@ -5,7 +5,7 @@
 @section("content")
 
     <div class="snel">
-        <a href="/Categories/index">Category</a><br>
+        <a href="/Categories">Category</a><br>
         <a href="/Savings/index">Savings</a>
     </div>
     <div>

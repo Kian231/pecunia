@@ -13,7 +13,7 @@ class CategoryController extends Controller
      */
     public function index()
     {
-        return view('/Categories');
+        return view('/Categories/index');
     }
 
     /**
@@ -33,7 +33,7 @@ class CategoryController extends Controller
         $category->title = $request->name;
         $category->description = $request->description;
         $category->save();
-        return redirect('/Categories');
+        return redirect('/Categories/index');
     }
 
     /**
@@ -60,7 +60,7 @@ class CategoryController extends Controller
         $category->title = $request->title;
         $category->description = $request->description;
         $category->save();
-        return redirect('/Categories');
+        return redirect('/Categories/index');
     }
 
     /**
@@ -69,6 +69,6 @@ class CategoryController extends Controller
     public function destroy(Category $category)
     {
         $category->delete();
-        return redirect('/Categories');
+        return redirect('/Categories/index');
     }
 }

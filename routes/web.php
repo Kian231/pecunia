@@ -21,4 +21,5 @@ Route::resources([
     'Categories' => \App\Http\Controllers\CategoryController::class,
     'Savings'=> \App\Http\Controllers\SavingController::class,
     'Transactions'=> \App\Http\Controllers\TransactionController::class,
+    'Users'=> \App\Http\Controllers\UserController::class,
 ]);

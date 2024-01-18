@@ -45,7 +45,7 @@ class UserController extends Controller
      */
     public function edit(User $user)
     {
-        //
+        return view('/Users/edit');
     }
 
     /**
@@ -53,7 +53,10 @@ class UserController extends Controller
      */
     public function update(UpdateUserRequest $request, User $user)
     {
-        //
+        $user->title = $request->title;
+        $user->description = $request->description;
+        $user->save();
+        return redirect('/Users/index');
     }
 
     /**

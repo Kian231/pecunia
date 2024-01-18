@@ -17,6 +17,14 @@ Route::get('/', function () {
     return view('/auth/welcome');
 });
 
+Route::get('/inloggen', function () {
+    return view('/auth/inloggen');
+});
+
+Route::get('/registreren', function () {
+    return view('/auth/registreren');
+});
+
 Route::resources([
     'Categories' => \App\Http\Controllers\CategoryController::class,
     'Savings'=> \App\Http\Controllers\SavingController::class,

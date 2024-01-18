@@ -3,8 +3,8 @@
 @section("title","Geldwijzer")
 
 @section("content")
-
-    @foreach($Categories as $Category)
-{{$Category->id}} | {{$Category->title}}
+dksjlfjkl
+    @foreach($categories as $category)
+        {{$category->id}}  {{$category->title}}
     @endforeach
 @endsection

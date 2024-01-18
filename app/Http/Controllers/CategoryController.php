@@ -13,7 +13,9 @@ class CategoryController extends Controller
      */
     public function index()
     {
-        return view('/Categories/index');
+        return view('Categories/index')->with([
+            'categories' => Category::all()
+        ]);
     }
 
     /**
@@ -21,7 +23,9 @@ class CategoryController extends Controller
      */
     public function create()
     {
-        return view('/Categories/create');
+        return view('Categories/create')->with([
+            'categories' => Category::all()
+        ]);
     }
 
     /**

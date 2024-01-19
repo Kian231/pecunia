@@ -5,6 +5,7 @@
 @section('content')
 
     <form>
+        @csrf
         <div class="registreren">
             <h2>Registreren</h2>
             <p>Vul dit formulier in om een account te maken.</p>

@@ -183,4 +183,5 @@ input[type=text], input[type=password] {
 
 .registreren {
     padding: 16px;
+    max-width: 500px;
 }

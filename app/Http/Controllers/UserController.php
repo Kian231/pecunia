@@ -21,7 +21,9 @@ class UserController extends Controller
      */
     public function create()
     {
-        //
+        return view('auth/registreren')->with([
+            'users' => user::all()
+        ]);
     }
 
     /**
@@ -29,7 +31,10 @@ class UserController extends Controller
      */
     public function store(StoreUserRequest $request)
     {
-        //
+        $user = new user();
+        $user->title = $request->name;
+        $user->save();
+        return redirect('/dashboard');
     }
 
     /**
@@ -45,7 +50,7 @@ class UserController extends Controller
      */
     public function edit(User $user)
     {
-        return view('/Users/edit');
+        return view('/users/edit');
     }
 
     /**
@@ -56,7 +61,7 @@ class UserController extends Controller
         $user->title = $request->title;
         $user->description = $request->description;
         $user->save();
-        return redirect('/Users/index');
+        return redirect('/users/index');
     }
 
     /**

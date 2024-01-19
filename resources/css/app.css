@@ -138,3 +138,11 @@ body::-webkit-scrollbar-thumb {
     text-align: center;
     margin-top: 100px;
 }
+
+.editcategory {
+    display: flex;
+    height: 15vh;
+    justify-content: center;
+    width: 100vw;
+    text-indent: 1vw;
+}

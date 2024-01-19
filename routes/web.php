@@ -29,6 +29,8 @@ Route::get('/registreren', function () {
     return view('/auth/registreren');
 });
 
+Route::post('/registreren',[UserController::class,'store']);
+
 Route::get('/dashboard', function () {
     return view('/dashboard/index');
 });

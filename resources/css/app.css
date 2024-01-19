@@ -220,3 +220,6 @@ button:hover {
     height: 100vh;
     font-family: Verdana, sans-serif;
 }
+.errors{
+    color: red;
+}

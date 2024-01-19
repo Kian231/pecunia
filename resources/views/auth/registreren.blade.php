@@ -4,21 +4,35 @@
 
 @section('content')
 
-    <form>
+    @if($errors->all())
+       <div class="errors">
+           @foreach($errors->all() as $error)
+               <p>{{$error}}</p>
+           @endforeach
+       </div>
+    @endif
+
+    <form method="POST" action="/register">
         @csrf
-        <div class="registreren" action="{{route('categories.store')}}" method="post">
+        <div class="registreren">
             <h2>Registreren</h2>
             <p>Vul dit formulier in om een account te maken.</p>
             <hr>
-
+            <label for="name"><b>Naam</b></label>
+            <br>
+            <input type="text" name="name" id="name">
+            <br>
             <label for="email"><b>Email</b></label>
-            <input type="text" name="email" id="email" verplicht>
-
+            <br>
+            <input type="text" name="email" id="email">
+            <br>
             <label for="psw"><b>Wachtwoord</b></label>
-            <input type="password" name="psw" id="psw" verplicht>
-
+            <br>
+            <input type="password" name="password" id="psw">
+            <br>
             <label for="psw-repeat"><b>Herhaal wachtwoord</b></label>
-            <input type="password" name="psw-repeat" id="psw-repeat" verplicht>
+            <br>
+            <input type="password" name="password_confirmation" id="psw-repeat" verplicht>
 
             <a href="/dashboard/index">
             <button type="submit" class="registerbtn" >Registreer</button>

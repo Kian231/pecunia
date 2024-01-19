@@ -1,3 +1,9 @@
+@import "auth.css";
+@import "categories.css";
+@import "responsive.css";
+@import "savings.css";
+@import "transactions.css";
+
 * {
     box-sizing: border-box;
 }

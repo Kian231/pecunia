@@ -13,8 +13,8 @@ class CategoryController extends Controller
      */
     public function index()
     {
-        return view('Categories/index')->with([
-            'categories' => Category::all()
+        return view('categories/index')->with([
+            'categories' => category::all()
         ]);
     }
 
@@ -23,8 +23,8 @@ class CategoryController extends Controller
      */
     public function create()
     {
-        return view('Categories/create')->with([
-            'categories' => Category::all()
+        return view('categories/create')->with([
+            'categories' => category::all()
         ]);
     }
 
@@ -33,10 +33,10 @@ class CategoryController extends Controller
      */
     public function store(StoreCategoryRequest $request)
     {
-        $category = new Category();
+        $category = new category();
         $category->title = $request->name;
         $category->save();
-        return redirect('/Categories');
+        return redirect('/categories');
     }
 
     /**
@@ -52,26 +52,27 @@ class CategoryController extends Controller
      */
     public function edit(Category $category)
     {
-        return view('/Categories/edit');
+        return view('/categories/edit')->with([
+            'category' => $category
+        ]);
     }
 
     /**
      * Update the specified resource in storage.
      */
-    public function update(UpdateCategoryRequest $request, Category $category)
+    public function update(UpdateCategoryRequest $request, category $category)
     {
         $category->title = $request->title;
-        $category->description = $request->description;
         $category->save();
-        return redirect('/Categories/index');
+        return redirect('/categories');
     }
 
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Category $category)
+    public function destroy(category $category)
     {
         $category->delete();
-        return redirect('/Categories/index');
+        return redirect('/categories');
     }
 }

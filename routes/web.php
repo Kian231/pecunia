@@ -1,5 +1,9 @@
 <?php
 
+use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\SavingController;
+use App\Http\Controllers\TransactionController;
+use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -26,8 +30,8 @@ Route::get('/registreren', function () {
 });
 
 Route::resources([
-    'Categories' => \App\Http\Controllers\CategoryController::class,
-    'Savings'=> \App\Http\Controllers\SavingController::class,
-    'Transactions'=> \App\Http\Controllers\TransactionController::class,
-    'Users'=> \App\Http\Controllers\UserController::class,
+    'categories' => CategoryController::class,
+    'Savings'=> SavingController::class,
+    'Transactions'=> TransactionController::class,
+    'Users'=> UserController::class,
 ]);

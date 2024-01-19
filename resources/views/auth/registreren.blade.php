@@ -20,7 +20,9 @@
             <label for="psw-repeat"><b>Herhaal wachtwoord</b></label>
             <input type="password" name="psw-repeat" id="psw-repeat" verplicht>
 
-            <button type="submit" class="registerbtn" ><a href="/dashboard/index">Registreer</button></a>
+            <a href="/dashboard/index">
+            <button type="submit" class="registerbtn" >Registreer</button>
+            </a>
         </div>
 
         <div class="container signin">

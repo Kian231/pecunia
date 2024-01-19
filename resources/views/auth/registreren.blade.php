@@ -6,7 +6,7 @@
 
     <form>
         @csrf
-        <div class="registreren">
+        <div class="registreren" action="{{route('categories.store')}}" method="post">
             <h2>Registreren</h2>
             <p>Vul dit formulier in om een account te maken.</p>
             <hr>
@@ -20,7 +20,7 @@
             <label for="psw-repeat"><b>Herhaal wachtwoord</b></label>
             <input type="password" name="psw-repeat" id="psw-repeat" verplicht>
 
-            <button type="submit" class="registerbtn">Registreer</button>
+            <button type="submit" class="registerbtn" ><a href="/dashboard/index">Registreer</button></a>
         </div>
 
         <div class="container signin">

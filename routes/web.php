@@ -29,6 +29,10 @@ Route::get('/registreren', function () {
     return view('/auth/registreren');
 });
 
+Route::get('/dashboard', function () {
+    return view('/dashboard/index');
+});
+
 Route::resources([
     'categories' => CategoryController::class,
     'Savings'=> SavingController::class,

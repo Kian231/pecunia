@@ -3,7 +3,7 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <form action="{{route('categories.update',['category' => $category->id])}}" method="post">
+        <form action="{{route('categories.update',['category' => $category->id])}}" method="post">
         @csrf
         @method("put")
         <label for="name">Name:</label><br>

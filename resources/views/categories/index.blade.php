@@ -3,18 +3,25 @@
 @section("title","Geldwijzer")
 
 @section("content")
+    <br>
     <div class="categorytext">
-        <div class="editcategory">
-        @foreach ($categories as $category)
-            {{$category->title}}
-            <a href="/categories/{{$category->id}}/edit">
-                Edit</a>
-            <form action="/categories/{{$category->id}}" method="post">
-                @csrf
-                @method('delete')
-                <button type="submit">Delete</button>
-            </form>
+        <button>
+            <a href="/categories/create">Create</a>
+        </button>
+    </div>
+    <br><br>
+        <div>
+            @foreach ($categories as $category)
+                <div class="categorytext">
+                    {{$category->title}}
+                    <button href="/categories/{{$category->id}}/edit">
+                        Edit</button>
+                    <form action="/categories/{{$category->id}}" method="post">
+                        @csrf
+                        @method('delete')
+                        <button type="submit">Delete</button>
+                    </form>
+                </div>
         </div>
         @endforeach
-    </div>
 @endsection

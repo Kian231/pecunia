@@ -31,7 +31,7 @@
                 </div>
             @endif
         <div class="container signin">
-            <p>Heb je al een account? <a href="/auth/inloggen">Inloggen</a>.</p>
+            <p>Heb je al een account? <a href="/inloggen">Inloggen</a>.</p>
         </div>
     </form>
 

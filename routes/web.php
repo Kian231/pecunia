@@ -33,7 +33,7 @@ Route::post('/registreren',[UserController::class,'store']);
 
 Route::get('/dashboard', function () {
     return view('/dashboard/index');
-});
+})->name("dashboard");
 
 Route::resources([
     'categories' => CategoryController::class,

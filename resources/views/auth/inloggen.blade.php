@@ -5,13 +5,17 @@
 @section('content')
 
     <div class="login">
-        <label for="uname"><b>Username</b></label>
-        <input type="text" placeholder="Enter Username" name="uname" required>
-
+        <h2>Login</h2>
+        <label for="name"><b>Name</b></label>
+        <input type="text" name="name" id="name">
+        <label for="email"><b>Email</b></label>
+        <input type="text" name="email" id="email">
         <label for="psw"><b>Password</b></label>
-        <input type="password" placeholder="Enter Password" name="psw" required>
+        <input type="password" name="password" id="psw">
 
-        <button type="submit">Login</button>
+        <a href="/dashboard/index">
+            <button type="submit" class="registerbtn" >Login</button>
+        </a>
         <label>
             <input type="checkbox" checked="checked" name="remember"> Remember me
         </label>

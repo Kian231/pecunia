@@ -37,6 +37,10 @@ body::-webkit-scrollbar-thumb {
     outline: 1px solid slategrey;
 }
 
+a:link {
+    text-decoration: none;
+}
+
 .navbar {
     display: flex;
     height: 90px;

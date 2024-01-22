@@ -15,10 +15,8 @@
         <h1>Geldwijzer</h1>
     </header>
     <div class="nav-buttons">
-        <button
-        <a href="/resources/views/auth/registreren.blade.php" class="custom-button">Inloggen</a></button>
-        <button
-        <a href="/resources/views/auth/registreren.blade.php" class="custom-button">Registreren</a></button>
+        <a href="auth/inloggen" class="custom-button">Login</a>
+        <a href="/auth/registreren" class="custom-button">Register</a>
     </div>
 </div>
 @yield('content')

@@ -21,8 +21,6 @@ Route::get('/', function () {
     return view('/auth/welcome');
 });
 
-Route::post('/register',[UserController::class,'store']);
-
 Route::get('/dashboard', function () {
     return view('/dashboard/index');
 })->name("dashboard");

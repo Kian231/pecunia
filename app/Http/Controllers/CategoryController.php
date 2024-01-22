@@ -13,7 +13,7 @@ class CategoryController extends Controller
      */
     public function index()
     {
-        return view('categories/index')->with([
+        return view('/categories/index')->with([
             'categories' => category::all()
         ]);
     }

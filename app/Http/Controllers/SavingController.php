@@ -14,7 +14,7 @@ class SavingController extends Controller
      */
     public function index()
     {
-        return view('/Savings/index')->with([
+        return view('/Savings')->with([
             'savings' => saving::all()
         ]);
     }
@@ -38,7 +38,7 @@ class SavingController extends Controller
         $saving->title = $request->title;
         $saving->description = $request->description;
         $saving->save();
-        return redirect('/Savings/index');
+        return redirect('/Savings');
     }
 
     /**
@@ -68,7 +68,7 @@ class SavingController extends Controller
         $saving->description = $request->description;
         $saving->save();
         //dd($request->members);
-        return redirect('/Savings/index');
+        return redirect('/Savings');
     }
 
     /**
@@ -77,6 +77,6 @@ class SavingController extends Controller
     public function destroy(Saving $saving)
     {
         $saving->delete();
-        return redirect('/Savings/index');
+        return redirect('/Savings');
     }
 }

@@ -4,7 +4,7 @@
 
 @section("content")
     <br>
-    <h1 class="categorytext">Categorieën</h1>
+    <h1 class="categorytext">Categories</h1>
     <div class="categorytext">
         <button>
             <a href="/categories/create">create</a>
@@ -15,9 +15,10 @@
         @foreach ($categories as $category)
             <div class="categorytext">
                 {{$category->title}}
-                <button href="/categories/{{$category->id}}/edit">
-                    Edit
-                </button>
+
+                <a href="/categories/{{$category->id}}/edit"><button>
+                        Edit</button>
+                </a>
                 <form action="/categories/{{$category->id}}" method="post">
                     @csrf
                     @method('delete')

@@ -5,11 +5,11 @@
 @section("content")
     <div class="editcategory">
         <div>
-            <h2>Categorie Maken</h2>
+            <h2>New Category</h2>
         </div>
         <form action="{{route('categories.store')}}" method="post">
             @csrf
-            <label for="name">Naam:</label><br>
+            <label for="name">Name:</label><br>
             <input type="text" id="name" name="name" value=""><br><br>
             <input type="submit" value="Create">
         </form>

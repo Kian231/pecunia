@@ -1,0 +1,17 @@
+@extends("layout.layout")
+
+@section("title","Geldwijzer")
+
+@section("content")
+    <div class="editcategory">
+        <div>
+            <h2>Create Saving</h2>
+        </div>
+        <form action="{{route('categories.store')}}" method="post">
+            @csrf
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" value=""><br><br>
+            <input type="submit" value="Create">
+        </form>
+    </div>
+@endsection

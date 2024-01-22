@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Category;
 use App\Models\Saving;
 use App\Http\Requests\StoreSavingRequest;
 use App\Http\Requests\UpdateSavingRequest;
@@ -13,7 +14,9 @@ class SavingController extends Controller
      */
     public function index()
     {
-        return view('/Savings/index');
+        return view('/Savings/index')->with([
+            'savings' => saving::all()
+        ]);
     }
 
     /**
@@ -22,6 +25,7 @@ class SavingController extends Controller
     public function create()
     {
         return view('/Savings/create')->with([
+            'savings' => saving::all()
         ]);
     }
 
@@ -50,7 +54,9 @@ class SavingController extends Controller
      */
     public function edit(Saving $saving)
     {
-        return view('/Savings/edit');
+        return view('/Savings/edit')->with([
+            'saving' => $saving
+        ]);
     }
 
     /**

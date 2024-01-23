@@ -4,7 +4,7 @@
 
 @section("content")
 
-    <h1 class="transaction-text">Categories</h1>
+    <h1 class="transaction-text">Transactions</h1>
     <div class="transaction-text">
         <button>
             <a href="/transactions/create">create</a>

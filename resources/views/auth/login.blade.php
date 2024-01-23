@@ -11,13 +11,12 @@
         <input type="text" name="email" id="email">
         <label for="psw"><b>Password</b></label>
         <input type="password" name="password" id="psw">
-
+        <label>
+            <input type="checkbox" name="remember"> Remember me
+        </label><br>
         <a href="/dashboard">
             <button type="submit" class="registerbtn" >Login</button>
         </a>
-        <label>
-            <input type="checkbox" checked="checked" name="remember"> Remember me
-        </label>
         @if($errors->all())
             <div class="errors">
                 @foreach($errors->all() as $error)
@@ -26,5 +25,5 @@
             </div>
         @endif
     </form>
-
+    
 @endsection

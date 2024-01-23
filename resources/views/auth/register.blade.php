@@ -16,10 +16,10 @@
             <label for="psw"><b>Password</b></label>
             <input type="password" name="password" id="psw">
             <label for="psw-repeat"><b>Confirm Password</b></label>
-            <input type="password" name="password_confirmation" id="psw-repeat" verplicht>
+            <input type="password" name="password_confirmation" id="psw-repeat">
 
             <a href="/dashboard/index">
-            <button type="submit" class="registerbtn" >Register</button>
+            <button type="submit" class="registerbtn">Register</button>
             </a>
         </div>
             @if($errors->all())
@@ -30,7 +30,7 @@
                 </div>
             @endif
         <div class="container signin">
-            <p>Already have a account? <a href="/inloggen">Login</a>.</p>
+            <p>Already have an account? <a href="/inloggen">Login</a>.</p>
         </div>
     </form>
 

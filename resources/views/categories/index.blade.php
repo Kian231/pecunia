@@ -1,9 +1,8 @@
-@extends("layout.layout")
+@extends("layout.layout2")
 
 @section("title","Geldwijzer")
 
 @section("content")
-    <br>
     <h1 class="categorytext">Categories</h1>
     <div class="categorytext">
         <button>

@@ -14,7 +14,7 @@ class SavingController extends Controller
      */
     public function index()
     {
-        return view('/Savings')->with([
+        return view('/Savings/index')->with([
             'savings' => saving::all()
         ]);
     }

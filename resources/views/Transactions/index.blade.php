@@ -12,7 +12,7 @@
     </div>
     <br><br>
     <div>
-        @foreach ($Transactions as $Transaction)
+        @foreach ($transactions as $Transaction)
             <div class="transaction-text">
                 {{$Transaction->title}}
 

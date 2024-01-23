@@ -22,6 +22,7 @@ main {
 h1 {
     font-family: Verdana, sans-serif;
     margin-left: 20px;
+    color: whitesmoke;
 }
 
 body::-webkit-scrollbar {

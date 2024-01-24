@@ -13,7 +13,7 @@ class TransactionController extends Controller
      */
     public function index()
     {
-        return view('/Transactions/index')->with([
+        return view('/transactions/index')->with([
             'transactions' => Transaction::all()
             ]);
     }
@@ -23,7 +23,7 @@ class TransactionController extends Controller
      */
     public function create()
     {
-        return view('/Transactions/create');
+        return view('/transactions/create');
     }
 
     /**
@@ -35,7 +35,7 @@ class TransactionController extends Controller
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
         $transaction->save();
-        return redirect('/Transactions');
+        return redirect('/transactions');
     }
 
     /**
@@ -51,7 +51,9 @@ class TransactionController extends Controller
      */
     public function edit(Transaction $transaction)
     {
-        return view('/Transactions/edit');
+        return view('transactions.edit')->with([
+            "transaction"=> $transaction,
+            ]);
     }
 
     /**
@@ -62,7 +64,7 @@ class TransactionController extends Controller
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
         $transaction->save();
-        return redirect('/Transactions');
+        return redirect('/transactions');
     }
 
     /**
@@ -71,6 +73,6 @@ class TransactionController extends Controller
     public function destroy(Transaction $transaction)
     {
         $transaction->delete();
-        return redirect('/Transactions');
+        return redirect('/transactions');
     }
 }

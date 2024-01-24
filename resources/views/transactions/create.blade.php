@@ -8,7 +8,7 @@
         <div>
             <h2 class="new-transaction">New Transaction</h2>
         </div>
-        <form action="{{route('Transactions.store')}}" method="post">
+        <form action="{{route('transactions.store')}}" method="post">
             @csrf
             <label for="name">Name:</label><br>
             <input type="text" id="title" name="title" value=""><br>

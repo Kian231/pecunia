@@ -28,6 +28,6 @@ Route::get('/dashboard', function () {
 Route::resources([
     'categories' => CategoryController::class,
     'Savings'=> SavingController::class,
-    'Transactions'=> TransactionController::class,
+    'transactions'=> TransactionController::class,
     'Users'=> UserController::class,
 ]);

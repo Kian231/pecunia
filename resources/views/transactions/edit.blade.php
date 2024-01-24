@@ -11,7 +11,7 @@
             @method("put")
             <label for="name">Name:</label><br>
             <input type="text" id="title" name="title" value="{{$transaction->title}}"><br><br>
-            <label for="amount">Cost:</label><br>
+            <label for="amount">Amount:</label><br>
             <input type="text" id="amount" name="amount" value="{{$transaction->amount}}"><br>
             <br><input type="submit" value="Update">
         </form>

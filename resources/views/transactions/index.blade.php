@@ -10,17 +10,17 @@
             <a href="/transactions/create">create</a>
         </button>
     </div>
-    <br><br>
+    <br>
     <div>
         @foreach ($transactions as $transaction)
             <div class="transaction-text">
-                {{$transaction->title}}
-                <br>
-                {{$transaction->amount}}
+                <p>ID = {{$transaction->title}}</p>
+                <p>Amount = {{$transaction->amount}}</p>
 
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>
+                <br>
                 <form action="/transaction/{{$transaction->id}}"method="post">
                     @csrf
                     @method('delete')

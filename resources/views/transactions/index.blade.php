@@ -21,7 +21,7 @@
                     <button>Edit</button>
                 </a>
                 <br>
-                <form action="/transaction/{{$transaction->id}}" method="post">
+                <form action="/transactions/{{$transaction->id}}" method="post">
                     @csrf
                     @method('delete')
                     <button type="submit">Delete</button>

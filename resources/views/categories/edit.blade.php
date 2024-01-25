@@ -3,8 +3,8 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <div class="editcategory">
-        <h1>Edit Category</h1>
+    <div class="edit-category">
+        <h1 class="edit-category">Edit Category</h1>
         <form action="{{route('categories.update',['category' => $category->id])}}" method="post">
             @csrf
             @method("put")

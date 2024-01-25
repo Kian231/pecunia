@@ -144,7 +144,7 @@ a:link {
     width: 400px;
 }
 
-.categorytext {
+.category-text {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -215,7 +215,7 @@ button:hover {
     color: white;
 }
 
-.editcategory {
+.edit-category {
     display: flex;
     flex-direction: column;
     justify-content: center;

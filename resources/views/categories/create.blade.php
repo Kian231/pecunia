@@ -3,9 +3,9 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <div class="editcategory">
+    <div class="edit-category">
         <div>
-            <h2>New Category</h2>
+            <h1 class="new-category">New Category</h1>
         </div>
         <form action="{{route('categories.store')}}" method="post">
             @csrf

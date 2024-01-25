@@ -3,16 +3,16 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <h1 class="categorytext">Categories</h1>
-    <div class="categorytext">
+    <h1 class="category-text">Categories</h1>
+    <div class="category-text">
         <button>
-            <a href="/categories/create">create</a>
+            <a class="create-btn" href="/categories/create">create</a>
         </button>
     </div>
     <br><br>
     <div>
         @foreach ($categories as $category)
-            <div class="categorytext">
+            <div class="category-text">
                 {{$category->title}}
 
                 <a href="/categories/{{$category->id}}/edit"><button>

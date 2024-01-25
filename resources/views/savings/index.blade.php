@@ -4,18 +4,18 @@
 
 @section("content")
 
-    <h1 class="categorytext">Savings</h1>
-    <div class="categorytext">
+    <h1 class="category-text">Savings</h1>
+    <div class="category-text">
         <div><br>
             <a href="/savings/create">
                 <button>Create New Saving</button>
             </a><br><br>
             @foreach ($savings as $saving)
-                <div class="categorytext">
+                <div class="category-text">
                     {{$saving->title}} {{$saving->description}}
-                    <button href="/savings{{$saving->id}}/edit">
-                        Edit
-                    </button>
+                    <a href="/savings{{$saving->id}}/edit">
+                        <button>Edit</button>
+                    </a>
                     <form action="/savings{{$saving->id}}" method="post">
                         @csrf
                         @method('delete')
@@ -24,5 +24,6 @@
                 </div>
         </div>
     </div>
-    @endforeach
+            @endforeach
+
 @endsection

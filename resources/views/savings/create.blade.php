@@ -3,7 +3,8 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <div class="editcategory">
+
+    <div class="edit-category">
         <div>
             <h2>Create Saving</h2>
         </div>
@@ -16,4 +17,5 @@
             <input type="submit" value="Create">
         </form>
     </div>
+
 @endsection

@@ -55,7 +55,7 @@ class SavingController extends Controller
     public function edit(Saving $saving)
     {
         return view('/savings/edit')->with([
-            'saving' => $saving
+            'saving' => $saving,
         ]);
     }
 

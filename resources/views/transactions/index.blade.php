@@ -7,7 +7,7 @@
     <h1 class="transaction-text">Transactions</h1>
     <div class="transaction-text">
         <button>
-            <a href="/transactions/create">create</a>
+            <a href="/transactions/create" class="create-btn">create</a>
         </button>
     </div>
     <br>

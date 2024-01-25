@@ -27,7 +27,7 @@ Route::get('/dashboard', function () {
 
 Route::resources([
     'categories' => CategoryController::class,
-    'Savings'=> SavingController::class,
+    'savings'=> SavingController::class,
     'transactions'=> TransactionController::class,
     'Users'=> UserController::class,
 ]);

@@ -7,7 +7,7 @@
         <div>
             <h2>Create Saving</h2>
         </div>
-        <form action="{{route('Savings.store')}}" method="post">
+        <form action="{{route('savings.store')}}" method="post">
             @csrf
             <label for="name">Name:</label><br>
             <input type="text" id="title" name="title" value=""><br>

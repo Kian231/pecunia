@@ -7,7 +7,7 @@
     <h1 class="categorytext">Savings</h1>
     <div class="categorytext">
         <div><br>
-            <a href="/Savings/create">
+            <a href="/savings/create">
                 <button>Create New Saving</button>
             </a><br><br>
             @foreach ($savings as $saving)

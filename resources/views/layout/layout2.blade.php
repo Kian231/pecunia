@@ -16,7 +16,7 @@
     </header>
         <div class="nav-buttons">
             <a href="/dashboard" class="custom-button">Dashboard</a>
-            <a href="/Savings" class="custom-button">Savings</a>
+            <a href="/savings" class="custom-button">Savings</a>
             <a href="/categories" class="custom-button">Categories</a>
             <a href="/transactions" class="custom-button">Transactions</a>
             <a href="/auth" class="custom-button">Logout</a>

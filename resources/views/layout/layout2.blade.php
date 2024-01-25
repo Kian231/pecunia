@@ -12,7 +12,7 @@
 
 <div class="navbar">
     <header class="logo">
-        <a href="/dashboard"><h1>Geldwijzer</h1></a>
+        <a class="geldwijzer" href="/dashboard"><h1>Geldwijzer</h1></a>
     </header>
         <div class="nav-buttons">
             <a href="/dashboard" class="custom-button">Dashboard</a>

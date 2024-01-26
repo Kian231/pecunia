@@ -6,7 +6,7 @@
 
     <div class="login-name">
         @auth
-            Ingelogd als {{ auth()->user()->name }}
+            Logged in as: {{ auth()->user()->name }}
         @endauth
     </div>
 

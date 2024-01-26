@@ -19,7 +19,10 @@
             <a href="/savings" class="custom-button">Savings</a>
             <a href="/categories" class="custom-button">Categories</a>
             <a href="/transactions" class="custom-button">Transactions</a>
-            <a href="/auth" class="custom-button">Logout</a>
+            <form METHOD="POST" action="{{route("logout")}}">
+                @csrf
+            <button class="custom-button">Logout</button>
+            </form>
         </div>
 </div>
 

@@ -4,10 +4,6 @@
 
 @section("content")
 
-    <div class="snel">
-        <a href="/categories">Category</a><br>
-        <a href="/Savings/">Savings</a>
-    </div>
     <div>
         <div class="boxes2">
             <div class="boxes">

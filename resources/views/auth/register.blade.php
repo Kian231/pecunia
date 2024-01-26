@@ -30,7 +30,7 @@
                 </div>
             @endif
         <div class="container signin">
-            <p>Already have an account? <a href="/inloggen">Login</a>.</p>
+            <p>Already have an account? <a href="/login">Login</a>.</p>
         </div>
     </form>
 

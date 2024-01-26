@@ -5,7 +5,7 @@
 @section("content")
 
     <div>
-        <div>
+        <div class="title-create">
             <h1 class="category-text">Savings</h1>
                 <br>
                 <a href="/savings/create" class="title-index">

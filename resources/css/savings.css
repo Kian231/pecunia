@@ -1,0 +1,9 @@
+.title-index {
+    display: flex;
+    align-items: center;
+}
+
+.title-create {
+    display: flex;
+    justify-content: center;
+}

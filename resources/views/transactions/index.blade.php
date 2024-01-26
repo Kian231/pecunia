@@ -4,12 +4,15 @@
 
 @section("content")
 
-    <h1 class="transaction-text">Transactions</h1>
-    <div class="transaction-text">
-        <button>
-            <a href="/transactions/create" class="create-btn">create</a>
-        </button>
-    </div>
+    <div>
+        <div class="title-create">
+            <h1 class="category-text">Transactions</h1>
+            <br>
+            <a href="/transactions/create" class="title-index">
+                <button>Create New Transaction</button>
+            </a><br>
+        </div>
+
     <br>
     <div>
         @foreach ($transactions as $transaction)

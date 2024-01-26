@@ -3,13 +3,18 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <h1 class="category-text">Categories</h1>
-    <div class="category-text">
-        <button>
-            <a class="create-btn" href="/categories/create">create</a>
-        </button>
-    </div>
+
+    <div>
+        <div class="title-create">
+            <h1 class="category-text">Categories</h1>
+            <br>
+            <a href="/categories/create" class="title-index">
+                <button>Create New Category</button>
+            </a><br>
+        </div>
+
     <br><br>
+
     <div>
         @foreach ($categories as $category)
             <div class="category-text">

@@ -24,6 +24,9 @@
                 @endforeach
             </div>
         @endif
+        <div class="container signin">
+            <p>Dont have an acccount yet? <a href="/login">Login</a>.</p>
+        </div>
     </form>
-    
+
 @endsection

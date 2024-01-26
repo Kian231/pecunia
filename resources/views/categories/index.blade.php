@@ -12,9 +12,7 @@
                 <button>Create New Category</button>
             </a><br>
         </div>
-
     <br><br>
-
     <div>
         @foreach ($categories as $category)
             <div class="category-text">

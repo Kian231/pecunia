@@ -4,8 +4,10 @@
 
 @section('content')
 
-@auth
-    Ingelogd als {{ auth()->user()->name }}
-@endauth
+    <div class="login-name">
+        @auth
+            Ingelogd als {{ auth()->user()->name }}
+        @endauth
+    </div>
 
 @endsection

@@ -5,9 +5,9 @@
 @section("content")
     <h1 class="category-text">Categories</h1>
     <div class="category-text">
-        <button>
-            <a class="create-btn" href="/categories/create">create</a>
-        </button>
+        <a href="/categories/create" class="title-index">
+            <button>Create new category</button>
+        </a>
     </div>
     <br><br>
     <div>

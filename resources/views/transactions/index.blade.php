@@ -4,11 +4,13 @@
 
 @section("content")
 
-    <h1 class="transaction-text">Transactions</h1>
-    <div class="transaction-text">
-        <button>
-            <a href="/transactions/create" class="create-btn">create</a>
-        </button>
+    <div>
+        <h1 class="category-text">Transactions</h1>
+            <br>
+        <a href="/transactions/create" class="title-index">
+            <button>Create new transaction</button>
+        </a>
+            <br>
     </div>
     <br>
     <div>

@@ -3,7 +3,7 @@
 @section("title","Geldwijzer")
 
 @section("content")
-    <div class="edit-category">
+    <div class="edit">
         <div>
             <h1 class="new-category">New Category</h1>
         </div>

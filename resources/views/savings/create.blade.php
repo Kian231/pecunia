@@ -4,7 +4,7 @@
 
 @section("content")
 
-    <div class="edit-category">
+    <div class="edit">
         <div>
             <h2>Create Saving</h2>
         </div>

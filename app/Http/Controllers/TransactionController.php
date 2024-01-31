@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Category;
 use App\Models\Transaction;
 use App\Http\Requests\StoreTransactionRequest;
 use App\Http\Requests\UpdateTransactionRequest;
@@ -23,7 +24,9 @@ class TransactionController extends Controller
      */
     public function create()
     {
-        return view('/transactions/create');
+        return view('/transactions/create', [
+            'categories' => Category::all()
+        ]);
     }
 
     /**

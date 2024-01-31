@@ -17,9 +17,6 @@
     <div>
         @foreach ($transactions as $transaction)
             <div class="transaction-text">
-                <p>ID = {{$transaction->title}}</p>
-                <p>Amount = {{$transaction->amount}}</p>
-
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>

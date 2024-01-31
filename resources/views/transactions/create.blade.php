@@ -16,7 +16,7 @@
             <input class="input" type="number" id="amount" name="amount" pattern="[0-9]*" inputmode="numeric">
             <br>
             @foreach($categories as $category)
-                <input type="checkbox" id="checkbox" name="categories" value="{{$categories}}">
+                <input type="radio" id="categories" name="categories" value="{{$category->id}}">
                 {{$category-> title}}
             @endforeach
             <br>

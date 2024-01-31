@@ -13,10 +13,10 @@
             </a><br>
         </div>
 
-    <br>
     <div>
         @foreach ($transactions as $transaction)
             <div class="transaction-text">
+                {{$transaction->title}} {{$transaction->description}}
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>

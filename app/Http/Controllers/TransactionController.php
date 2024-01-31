@@ -25,7 +25,7 @@ class TransactionController extends Controller
     public function create()
     {
         return view('/transactions/create', [
-            'categories' => Category::all()
+            'categories' => Category::where('user_id', auth()->id())->get()
         ]);
     }
 

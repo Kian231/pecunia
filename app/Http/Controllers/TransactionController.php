@@ -14,7 +14,7 @@ class TransactionController extends Controller
     public function index()
     {
         return view('/transactions/index')->with([
-            'transactions' => Transaction::where('user_id', auth()->id())->get()
+            'transactions' => Transaction::where('user_id()', auth()->id())->get()
             ]);
     }
 

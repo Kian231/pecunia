@@ -35,6 +35,7 @@ class TransactionController extends Controller
     public function store(StoreTransactionRequest $request)
     {
         $transaction = new Transaction();
+        $transaction->user_id = auth()->id();
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
         $transaction->save();

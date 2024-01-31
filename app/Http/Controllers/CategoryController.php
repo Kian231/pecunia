@@ -14,7 +14,7 @@ class CategoryController extends Controller
     public function index()
     {
         return view('/categories/index')->with([
-            'categories' => category::all()
+            'categories' => Category::where('user_id', auth()->id())->get()
         ]);
     }
 
@@ -34,6 +34,7 @@ class CategoryController extends Controller
     public function store(StoreCategoryRequest $request)
     {
         $category = new category();
+        $category->user_id = auth()->id();
         $category->title = $request->name;
         $category->save();
         return redirect('/categories');

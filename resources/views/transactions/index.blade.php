@@ -13,14 +13,12 @@
             </a><br>
         </div>
 
-    <div>
         @foreach ($transactions as $transaction)
-            <div class="transaction-text">
+            <div class="category-text">
                 {{$transaction->title}} {{$transaction->description}}
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>
-                <br>
                 <form action="/transactions/{{$transaction->id}}" method="post">
                     @csrf
                     @method('delete')

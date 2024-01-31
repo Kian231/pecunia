@@ -21,15 +21,15 @@ class CategoryPolicy
      */
     public function view(User $user, Category $category): bool
     {
-        //
+        return $user->id === $category->user_id;
     }
 
     /**
      * Determine whether the user can create models.
      */
-    public function create(User $user, Category $category): bool
+    public function create(User $user): bool
     {
-        return $user->id === $category->user_id;
+        //
     }
 
     /**

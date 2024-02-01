@@ -19,6 +19,11 @@
             <a href="/savings" class="custom-button">Savings</a>
             <a href="/categories" class="custom-button">Categories</a>
             <a href="/transactions" class="custom-button">Transactions</a>
+            <h2 class="login-name">
+                @auth
+                    Logged in as: {{ auth()->user()->name }}
+                @endauth
+            </h2>
             <form METHOD="POST" action="{{route("logout")}}">
                 @csrf
             <button class="custom-button">Logout</button>

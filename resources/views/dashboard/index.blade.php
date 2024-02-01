@@ -4,10 +4,6 @@
 
 @section('content')
 
-    <div class="login-name">
-        @auth
-            Logged in as: {{ auth()->user()->name }}
-        @endauth
-    </div>
+
 
 @endsection

@@ -15,7 +15,7 @@
 
         @foreach ($transactions as $transaction)
             <div class="category-text">
-                {{$transaction->title}}
+                {{$transaction->title}} {{$transaction->category->title}}
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>

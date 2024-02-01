@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->double('amount');
+            $table->foreignId('category_id');
             $table->timestamps();
         });
     }

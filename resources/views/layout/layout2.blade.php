@@ -21,7 +21,7 @@
             <a href="/transactions" class="custom-button">Transactions</a>
             <h2 class="login-name">
                 @auth
-                    Logged in as: {{ auth()->user()->name }}
+                    {{ auth()->user()->name }}
                 @endauth
             </h2>
             <form METHOD="POST" action="{{route("logout")}}">

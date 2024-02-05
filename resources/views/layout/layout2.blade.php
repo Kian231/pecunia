@@ -34,7 +34,7 @@
 @yield('content')
 
 <div class="help-btn">
-<img  id="help-icn" src="/plaatjes/vraagteken.webp" alt="help-icn">
+<img  id="help-icn" src="/plaatjes/vraagteken.svg" alt="help-icn">
 </div>
 
 <div id="popup" class="subforums">

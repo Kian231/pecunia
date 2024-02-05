@@ -40,12 +40,13 @@
 <div id="popup" class="subforums">
     <h2>Help</h2>
     <p>
-        In deze website kunt u uw geldzaken bijhouden.
-        U kunt in de dashboard kijken voor wat er is gebeurd met uw geld en dat kan gefilterd worden op jaar en maand.
-        In de savings kunt u savings maken en het bedrag invoeren.
-        Als u een transactie maakt gaat het gald van de saving af en word dat berekent.
-        Naast het kopje savings kunt u naar categories en kunt u categorieën aanmaken.
-        Die categorieën kunt u toevoegen aan een transactie om te zien waaraan u het geld uitgeeft.
+        On this website you can keep track of your money matters.
+        You can look in the dashboard for what has happened to your money and that can be filtered by year and month.
+        In the savings you can create savings and enter the amount.
+        When you make a transaction, the balance is deducted from the savings and calculated.
+        Next to savings you can go to categories and create categories.
+        You can add these categories to a transaction to see what you are spending the money on.
+        You can also see your name and log out.
     </p>
 </div>
 

@@ -261,11 +261,11 @@ button:hover {
     background-color: #cecccc;
     color: #000;
     position: fixed;
-    width: 80vw;
-    height: 80vh;
+    width: 40vw;
+    height: 25vh;
     left: 5vw;
     top: 5vh;
-    z-index: 10;
+
     padding: 20px;
     font-family: Verdana, sans-serif;
 

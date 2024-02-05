@@ -258,16 +258,26 @@ button:hover {
 }
 #popup {
     display: none;
-    background-color: #ccc8c8;
+    background-color: #cecccc;
     color: #000;
     position: fixed;
-    width: 90vw;
-    height: 90vh;
+    width: 80vw;
+    height: 80vh;
     left: 5vw;
     top: 5vh;
     z-index: 10;
     padding: 20px;
+    font-family: Verdana, sans-serif;
+
 }
 #popup.show {
     display: block;
+}
+
+.help-btn {
+    height: 89vh;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+
 }

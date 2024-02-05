@@ -28,14 +28,11 @@
                 @csrf
             <button class="custom-button">Logout</button>
             </form>
+                <img class="help-btn" id="help-icn" src="/plaatjes/vraagteken.svg" alt="help-icn">
         </div>
 </div>
 
 @yield('content')
-
-<div class="help-btn">
-<img  id="help-icn" src="/plaatjes/vraagteken.svg" alt="help-icn">
-</div>
 
 <div id="popup" class="subforums">
     <h2>Help</h2>

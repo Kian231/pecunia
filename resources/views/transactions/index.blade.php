@@ -7,12 +7,11 @@
     <div>
         <div class="title-create">
             <h1 class="category-text">Transactions</h1>
-            <br>
+
             <a href="/transactions/create" class="title-index">
                 <button>Create New Transaction</button>
             </a><br>
         </div>
-
         @foreach ($transactions as $transaction)
             <div class="category-text">
                 <p>{{$transaction->title}}</p>

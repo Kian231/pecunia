@@ -16,7 +16,11 @@
         @foreach ($transactions as $transaction)
             <div class="category-text">
                 <p>{{$transaction->title}}</p>
-                @if($transaction->category_id == -1) {{$transaction->category->title}} @endif
+                @if($transaction->category)
+                    {{$transaction->category->title}}
+                @else
+                    No category
+                @endif
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>

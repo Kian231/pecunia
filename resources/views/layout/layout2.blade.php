@@ -6,7 +6,7 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>@yield('title')</title>
-    @vite('resources/css/app.css')
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
 
@@ -31,7 +31,12 @@
         </div>
 </div>
 
-<div id="yourUlId" class="subforums" style="display: none; overflow-x: visible; overflow-y: visible; ">
+@yield('content')
+
+
+<img  id="help-icn" src="/plaatjes/vraagteken.webp" alt="help-icn">
+
+<div id="popup" class="subforums">
     <p>
         In deze website kunt u uw geldzaken bijhouden.
         U kunt in de dashboard kijken voor wat er is gebeurd met uw geld en dat kan gefilterd worden op jaar en maand.
@@ -40,14 +45,7 @@
         Naast het kopje savings kunt u naar categories en kunt u categorieën aanmaken.
         Die categorieën kunt u toevoegen aan een transactie om te zien waaraan u het geld uitgeeft.
     </p>
-    <img  id="help-icn" src="/plaatjes/vraagteken.webp" alt="help-icn">
 </div>
 
-<script>
-    var yourUl = document.getElementById("yourUlId");
-    yourUl.style.display = yourUl.style.display === 'none' ? '' : 'none';
-</script>
-
-@yield('content')
 </body>
 </html>

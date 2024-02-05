@@ -31,6 +31,23 @@
         </div>
 </div>
 
+<div id="yourUlId" class="subforums" style="display: none; overflow-x: visible; overflow-y: visible; ">
+    <p>
+        In deze website kunt u uw geldzaken bijhouden.
+        U kunt in de dashboard kijken voor wat er is gebeurd met uw geld en dat kan gefilterd worden op jaar en maand.
+        In de savings kunt u savings maken en het bedrag invoeren.
+        Als u een transactie maakt gaat het gald van de saving af en word dat berekent.
+        Naast het kopje savings kunt u naar categories en kunt u categorieën aanmaken.
+        Die categorieën kunt u toevoegen aan een transactie om te zien waaraan u het geld uitgeeft.
+    </p>
+    <img  id="help-icn" src="/plaatjes/vraagteken.webp" alt="help-icn">
+</div>
+
+<script>
+    var yourUl = document.getElementById("yourUlId");
+    yourUl.style.display = yourUl.style.display === 'none' ? '' : 'none';
+</script>
+
 @yield('content')
 </body>
 </html>

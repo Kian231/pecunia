@@ -2,3 +2,13 @@
     font-family: Verdana, sans-serif;
     padding: 10px;
 }
+
+#yourUlId {
+    color: black;
+    font-family: Verdana, sans-serif;
+}
+
+#help-icn {
+    max-height: 40px;
+    max-width: 40px;
+}

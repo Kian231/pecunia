@@ -33,10 +33,12 @@
 
 @yield('content')
 
-
+<div class="help-btn">
 <img  id="help-icn" src="/plaatjes/vraagteken.webp" alt="help-icn">
+</div>
 
 <div id="popup" class="subforums">
+    <h2>Help</h2>
     <p>
         In deze website kunt u uw geldzaken bijhouden.
         U kunt in de dashboard kijken voor wat er is gebeurd met uw geld en dat kan gefilterd worden op jaar en maand.

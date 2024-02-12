@@ -3,8 +3,9 @@
 @section("title","Geldwijzer")
 
 @section("content")
-
-    <div>
+    <br>
+<div class="saving-width">
+    <div class="saving-mbox">
         <div class="title-create">
             <h1 class="category-text">Savings</h1>
             <br>
@@ -14,11 +15,13 @@
         </div>
 
         @foreach ($savings as $saving)
-            <div class="category-text">
-                <div>
+            <div class="saving-width">
+                <div class="saving-box">
                     <div class="saving-columns">
-                        {{$saving->title}} | € {{$saving->description}}
-                        <div>
+                        <div class="saving-btnspace">
+                            {{$saving->title}} | € {{$saving->description}}
+                        </div>
+                        <div class="saving-btns">
                             <a href="/savings/{{$saving->id}}/edit">
                                 <button>Edit</button>
                             </a>
@@ -31,7 +34,7 @@
                     </div>
                 </div>
             </div>
-    </div>
     @endforeach
-
+    </div>
+</div>
 @endsection

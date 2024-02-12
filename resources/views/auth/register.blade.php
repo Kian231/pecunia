@@ -17,7 +17,6 @@
             <input type="password" name="password" id="psw">
             <label for="psw-repeat"><b>Confirm Password</b></label>
             <input type="password" name="password_confirmation" id="psw-repeat">
-
             <a href="/dashboard/index">
             <button type="submit" class="registerbtn">Register</button>
             </a>

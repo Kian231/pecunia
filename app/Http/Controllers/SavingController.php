@@ -34,6 +34,11 @@ class SavingController extends Controller
      */
     public function store(StoreSavingRequest $request)
     {
+        $request->validate([
+            'title' => 'required',
+            'description' => 'required',
+        ]);
+
         $saving = new Saving();
         $saving->title = $request->title;
         $saving->description = $request->description;
@@ -65,7 +70,7 @@ class SavingController extends Controller
     public function update(UpdateSavingRequest $request, Saving $saving)
     {
         $saving->title = $request->title;
-        $saving->description = $request->description;
+        $saving->description = number_format($request->description, 2);
         $saving->save();
         //dd($request->members);
         return redirect('/savings');

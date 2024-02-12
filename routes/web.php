@@ -21,13 +21,15 @@ Route::get('/', function () {
     return view('/dashboard/welcome');
 });
 
-Route::get('/dashboard', function () {
-    return view('/dashboard/index');
-})->name("dashboard");
 
-Route::resources([
-    'categories' => CategoryController::class,
-    'savings'=> SavingController::class,
-    'transactions'=> TransactionController::class,
-    'Users'=> UserController::class,
-]);
+Route::middleware('auth')->group(function (){
+    Route::get('/dashboard', function () {
+        return view('/dashboard/index');
+    })->name("dashboard");
+        Route::resources([
+            'categories' => CategoryController::class,
+            'savings' => SavingController::class,
+            'transactions' => TransactionController::class,
+            'Users' => UserController::class,
+        ]);
+});

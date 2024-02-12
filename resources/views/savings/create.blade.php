@@ -17,7 +17,13 @@
             <input type="submit" value="Create">
         </form>
     </div>
-
+    @if($errors->all())
+        <div class="errors">
+            @foreach($errors->all() as $error)
+                <p>{{$error}}</p>
+            @endforeach
+        </div>
+    @endif
 @endsection
 
 

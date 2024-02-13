@@ -42,6 +42,12 @@ a:link {
     text-decoration: none;
 }
 
+.sitename {
+    font-family: Verdana, sans-serif;
+    margin-left: 20px;
+    color: whitesmoke;
+}
+
 .navbar {
     display: flex;
     height: 90px;
@@ -281,4 +287,8 @@ button:hover {
     display: flex;
     align-items: end;
     justify-content: end;
+}
+
+.createtitle {
+    color: black;
 }

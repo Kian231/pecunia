@@ -12,7 +12,9 @@
 
 <div class="navbar">
     <header class="logo">
-        <a class="geldwijzer" href="/auth"><h1>Geldwijzer</h1></a>
+        <div class="sitename">
+            <a class="geldwijzer" href="/auth"><h1>Geldwijzer</h1></a>
+        </div>
     </header>
     <div class="nav-buttons">
         <a href="/login" class="custom-button">Login</a>

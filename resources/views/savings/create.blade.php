@@ -3,15 +3,13 @@
 @section("title","Geldwijzer")
 
 @section("content")
-
+<br>
     <div class="edit">
-        <div>
-            <h2>Create Saving</h2>
-        </div>
+            <h1 class="createtitle">Create Saving</h1>
         <form action="{{route('savings.store')}}" method="post">
             @csrf
             <label for="name">Name:</label><br>
-            <input type="text" id="title" name="title" value=""><br>
+            <input type="text" id="title" name="title" value=""><br><br>
             <label for="budget">Budget:</label><br>
             <input class="input" type="number" id="description" name="description" pattern="[0-9]*" inputmode="numeric"><br>
             <input type="submit" value="Create">

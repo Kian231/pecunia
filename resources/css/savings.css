@@ -16,29 +16,14 @@
     align-items: center;
 }
 
-.saving-box {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-sizing: border-box;
-    border-top: 1px solid black;
-    border-bottom-left-radius: 20px;
-    border-bottom-right-radius: 20px;
-    width: 500px;
-    height: 50px;
-    color: black;
-}
 
 .saving-mbox {
-    box-sizing: border-box;
-    border: 1px solid black;
-    border-radius: 17px;
     color: black;
 }
 
 .saving-btnspace {
     display: flex;
-    margin-right: 100px;
+    margin-right: 8vw;
 }
 
 .saving-btns {

@@ -1,3 +1,17 @@
 .new-category {
     color: black;
 }
+
+.categories-columns {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.categories-btnspace {
+        display: flex;
+        margin-right: 8vw;
+
+}

@@ -3,18 +3,21 @@
 @section("title","Geldwijzer")
 
 @section("content")
-
+        <br>
     <div>
         <div class="title-create">
             <h1 class="category-text">Transactions</h1>
 
             <a href="/transactions/create" class="title-index">
                 <button>Create New Transaction</button>
-            </a><br>
+            </a>
         </div>
-        @foreach ($transactions as $transaction)
+                <div class="transactions-columns">
+                    @foreach ($transactions as $transaction)
             <div class="category-text">
-                <p>{{$transaction->title}}</p>
+                <div class="transactions-btnspace">
+                    {{$transaction->title}}
+                </div>
                 @if($transaction->category_title == -1) {{$transaction->category->title}} @endif
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>

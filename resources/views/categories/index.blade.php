@@ -3,7 +3,7 @@
 @section("title","Geldwijzer")
 
 @section("content")
-
+        <br>
     <div>
         <div class="title-create">
             <h1 class="category-text">Categories</h1>
@@ -13,9 +13,12 @@
             </a>
         </div>
     <div>
-        @foreach ($categories as $category)
+            <div class="categories-columns">
+                @foreach ($categories as $category)
             <div class="category-text">
+                <div class="categories-btnspace">
                 {{$category->title}}
+                </div>
                 <a href="/categories/{{$category->id}}/edit"><button>
                         Edit</button>
                 </a>
@@ -24,6 +27,7 @@
                     @method('delete')
                     <button type="submit">Delete</button>
                 </form>
+                </div>
             </div>
     </div>
     @endforeach

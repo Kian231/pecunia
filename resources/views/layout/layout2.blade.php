@@ -28,7 +28,7 @@
                 @csrf
             <button class="custom-button">Logout</button>
             </form>
-                <img class="help-btn" id="help-icn" src="/plaatjes/vraagteken.svg" alt="help-icn">
+                <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
         </div>
 </div>
 

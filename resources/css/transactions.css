@@ -22,3 +22,16 @@
 .create-btn {
     color: black;
 }
+
+.transactions-btnspace {
+    display: flex;
+    margin-right: 8vw;
+}
+
+.transactions-columns {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}

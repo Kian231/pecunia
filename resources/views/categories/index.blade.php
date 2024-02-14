@@ -17,10 +17,10 @@
                 @foreach ($categories as $category)
             <div class="category-text">
                 <div class="categories-btnspace">
-                {{$category->title}}
+                    {{$category->title}}
                 </div>
-                <a href="/categories/{{$category->id}}/edit"><button>
-                        Edit</button>
+                <a href="/categories/{{$category->id}}/edit">
+                    <button>Edit</button>
                 </a>
                 <form action="/categories/{{$category->id}}" method="post">
                     @csrf

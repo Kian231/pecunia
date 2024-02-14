@@ -15,18 +15,22 @@
         <a class="geldwijzer" href="/dashboard"><h1>Geldwijzer</h1></a>
     </header>
         <div class="nav-buttons" id="navbar-responsive">
-
-                <a class="hamburger"><img src="/plaatjes/hamburger.svg" onclick="toggleMenu()"></a>
-
+            <div class="dropdown-ls">
+            <button><img src="/plaatjes/hamburger.svg" alt="menu"></button>
+        </div>
+        <div class="dropdown">
             <a href="/dashboard" class="custom-button">Dashboard</a>
             <a href="/savings" class="custom-button">Savings</a>
             <a href="/categories" class="custom-button">Categories</a>
             <a href="/transactions" class="custom-button">Transactions</a>
-            <h2 class="login-name">
-                @auth
-                    {{ auth()->user()->name }}
-                @endauth
-            </h2>
+        </div>
+    <div>
+                <h2 class="login-name">
+                    @auth
+                        {{ auth()->user()->name }}
+                    @endauth
+                </h2>
+            </div>
             <form METHOD="POST" action="{{route("logout")}}">
                 @csrf
             <button class="custom-button">Logout</button>

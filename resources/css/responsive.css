@@ -24,6 +24,34 @@
     #nav-non-responsive {
         display: none;
     }
+
+    .custom-button{
+           display: none;
+       }
+    .show{
+        display: block;
+    }
+    .nav-buttons {
+
+    }
+    .login-name {
+        display: none;
+    }
+    #navbar-responsive {
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        position: fixed;margin-top: 40vh;
+        align-items: end;
+    }
+    .dropdown#toggle {
+        width: 100vw;
+        height: 100vh;
+    }
+    .dropdown-ls {
+     display: flex;
+        margin-bottom: 307px;
+    }
 }
 
 @media screen and (min-width: 767px) {

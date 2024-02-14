@@ -8,10 +8,10 @@ if (toggle) {
     });
 }
 
-let toggle = document.querySelector('.hamburger');
-if (toggle) {
-    toggle.addEventListener('click', function() {
-        let popup = document.querySelector('.hamburger');
-        popup.classList.toggle('show');
-    });
-}
+document.querySelector('.nav-buttons > button').addEventListener('click', function() {
+    document.querySelectorAll('.custom-button').forEach((element) => {
+            element.classList.toggle('show');
+        }
+    )
+
+});

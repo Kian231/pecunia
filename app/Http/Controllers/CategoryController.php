@@ -14,7 +14,7 @@ class CategoryController extends Controller
     public function index()
     {
         return view('/categories/index')->with([
-            'categories' => Category::where('user_id', auth()->id())->get()
+            'categories' => auth()->user()->categories
         ]);
     }
 

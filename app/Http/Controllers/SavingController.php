@@ -15,7 +15,7 @@ class SavingController extends Controller
     public function index()
     {
         return view('/savings/index')->with([
-            'savings' => saving::all()
+            'savings' => auth()->user()->savings
         ]);
     }
 

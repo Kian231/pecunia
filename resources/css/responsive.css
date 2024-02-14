@@ -15,5 +15,22 @@
     .saving-box {
         width: auto;
     }
+    .hamburger {
+        display: block;
+    }
+    #navbar-responsive {
+        display: block;
+    }
+    #nav-non-responsive {
+        display: none;
+    }
+}
 
+@media screen and (min-width: 767px) {
+    .hamburger {
+        display: none;
+    }
+    #navbar-responsive {
+        display: none;
+    }
 }

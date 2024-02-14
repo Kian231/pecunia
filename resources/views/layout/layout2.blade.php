@@ -14,7 +14,8 @@
     <header class="logo">
         <a class="geldwijzer" href="/dashboard"><h1>Geldwijzer</h1></a>
     </header>
-        <div class="nav-buttons">
+        <div class="nav-buttons" id="navbar-responsive">
+            <img src="/plaatjes/hamburger.">
             <a href="/dashboard" class="custom-button">Dashboard</a>
             <a href="/savings" class="custom-button">Savings</a>
             <a href="/categories" class="custom-button">Categories</a>

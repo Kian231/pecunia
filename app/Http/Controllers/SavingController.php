@@ -42,6 +42,7 @@ class SavingController extends Controller
         $saving = new Saving();
         $saving->title = $request->title;
         $saving->description = $request->description;
+        $saving->user_id = auth()->id();
         $saving->save();
         return redirect('/savings');
     }

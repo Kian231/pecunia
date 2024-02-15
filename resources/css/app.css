@@ -62,7 +62,6 @@ a:link {
 .nav-buttons {
     display: flex;
     height: 90px;
-
     padding: 10px;
 }
 
@@ -212,7 +211,7 @@ button {
 }
 
 .dropdown-ls > button {
-    background-color: pink;
+    background-color: #153194;
 }
 
 button:hover {

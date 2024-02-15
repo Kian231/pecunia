@@ -51,6 +51,9 @@
     .dropdown-ls {
      display: flex;
     }
+    .dropdown-ls > button {
+        background-color: #153194;
+    }
 }
 
 @media screen and (min-width: 767px) {

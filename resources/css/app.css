@@ -210,10 +210,6 @@ button {
     transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
 }
 
-.dropdown-ls > button {
-    background-color: #153194;
-}
-
 button:hover {
     background-color: #007bff;
     color: white;

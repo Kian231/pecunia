@@ -8,7 +8,7 @@ if (toggle) {
     });
 }
 
-document.querySelector('.nav-buttons > button').addEventListener('click', function() {
+document.querySelector('.nav-buttons > .dropdown-ls > button').addEventListener('click', function() {
     document.querySelectorAll('.custom-button').forEach((element) => {
             element.classList.toggle('show');
         }

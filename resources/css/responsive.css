@@ -41,7 +41,7 @@
         width: 100vw;
         display: flex;
         flex-direction: column;
-        position: fixed;margin-top: 40vh;
+        position: fixed;
         align-items: end;
     }
     .dropdown#toggle {
@@ -50,7 +50,6 @@
     }
     .dropdown-ls {
      display: flex;
-        margin-bottom: 307px;
     }
 }
 

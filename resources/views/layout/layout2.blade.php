@@ -14,8 +14,8 @@
     <header class="logo">
         <a class="geldwijzer" href="/dashboard"><h1>Geldwijzer</h1></a>
     </header>
-        <div class="nav-buttons" id="navbar-responsive">
-            <div class="dropdown-ls">
+    <div class="nav-buttons" id="navbar-responsive">
+        <div class="dropdown-ls">
             <button><img src="/plaatjes/hamburger.svg" alt="menu"></button>
         </div>
         <div class="dropdown">
@@ -24,34 +24,34 @@
             <a href="/categories" class="custom-button">Categories</a>
             <a href="/transactions" class="custom-button">Transactions</a>
         </div>
-    <div>
-                <h2 class="login-name">
-                    @auth
-                        {{ auth()->user()->name }}
-                    @endauth
-                </h2>
-            </div>
-            <form METHOD="POST" action="{{route("logout")}}">
-                @csrf
-            <button class="custom-button">Logout</button>
-            </form>
-                <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
-        </div>
-    <div class="nav-buttons" id="nav-non-responsive">
-            <a href="/dashboard" class="custom-button">Dashboard</a>
-            <a href="/savings" class="custom-button">Savings</a>
-            <a href="/categories" class="custom-button">Categories</a>
-            <a href="/transactions" class="custom-button">Transactions</a>
+        <div>
             <h2 class="login-name">
                 @auth
                     {{ auth()->user()->name }}
                 @endauth
             </h2>
-            <form METHOD="POST" action="{{route("logout")}}">
-                @csrf
-                <button class="custom-button">Logout</button>
-            </form>
-            <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
+        </div>
+        <form METHOD="POST" action="{{route("logout")}}">
+            @csrf
+            <button class="custom-button">Logout</button>
+        </form>
+        <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
+    </div>
+    <div class="nav-buttons" id="nav-non-responsive">
+        <a href="/dashboard" class="custom-button">Dashboard</a>
+        <a href="/savings" class="custom-button">Savings</a>
+        <a href="/categories" class="custom-button">Categories</a>
+        <a href="/transactions" class="custom-button">Transactions</a>
+        <h2 class="login-name">
+            @auth
+                {{ auth()->user()->name }}
+            @endauth
+        </h2>
+        <form METHOD="POST" action="{{route("logout")}}">
+            @csrf
+            <button class="custom-button">Logout</button>
+        </form>
+        <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
     </div>
 </div>
 

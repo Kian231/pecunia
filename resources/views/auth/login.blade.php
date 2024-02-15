@@ -25,7 +25,7 @@
             </div>
         @endif
         <div class="container signin">
-            <p>Don't have an acccount yet? <a href="/login">Login</a>.</p>
+            <p>Don't have an acccount yet? <a href="/register">Register</a>.</p>
         </div>
     </form>
 

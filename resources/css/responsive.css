@@ -25,9 +25,15 @@
         display: none;
     }
 
-    .custom-button{
-           display: none;
-       }
+    .menu{
+        display: none;
+        position: absolute;
+        top:10rem;
+        left:0;
+        width:100vw;
+        height:100vh;
+        background-color: #000000d0;
+    }
     .show{
         display: block;
     }
@@ -55,8 +61,13 @@
         background-color: #153194;
     }
     .dropdown {
-        background-color: #153194;
-
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 10rem;
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
     }
 }
 

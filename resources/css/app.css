@@ -4,6 +4,7 @@
 @import "savings.css";
 @import "transactions.css";
 @import "layout.css";
+@import "dashboard.css";
 
 * {
     box-sizing: border-box;
@@ -22,7 +23,7 @@ main {
 h1 {
     font-family: Verdana, sans-serif;
     margin-left: 20px;
-    color: whitesmoke;
+
 }
 
 body::-webkit-scrollbar {

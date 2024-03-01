@@ -77,6 +77,8 @@ a:link {
     font-family: Verdana, sans-serif;
     transition: background-color 0.3s ease, color 0.3s ease;
     margin-right: 15px;
+    max-height: 45px;
+    margin-top: 12px;
 }
 
 .custom-button:hover {
@@ -244,6 +246,7 @@ button:hover {
 
 .login-name {
     color: black;
+    margin-top: 10px;
 }
 
 .input {
@@ -258,6 +261,7 @@ button:hover {
 #help-icn {
     position: relative;
     z-index: 20;
+    margin-top: 7px;
 }
 #popup {
     display: none;

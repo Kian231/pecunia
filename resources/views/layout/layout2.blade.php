@@ -24,6 +24,10 @@
             <a href="/savings" class="custom-button">Savings</a>
             <a href="/categories" class="custom-button">Categories</a>
             <a href="/transactions" class="custom-button">Transactions</a>
+            <form METHOD="POST" action="{{route("logout")}}">
+                @csrf
+                <button class="custom-button">Logout</button>
+            </form>
         </div>
         <div>
             <h2 class="login-name">
@@ -33,12 +37,6 @@
             </h2>
         </div>
         </div>
-        <div class="menu">
-        <form METHOD="POST" action="{{route("logout")}}">
-            @csrf
-            <button class="custom-button">Logout</button>
-        </form>
-    </div>
         <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
     </div>
     <div class="nav-buttons" id="nav-non-responsive">

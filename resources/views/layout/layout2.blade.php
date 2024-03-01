@@ -33,7 +33,7 @@
             </h2>
         </div>
         </div>
-        <div class="dropdown">
+        <div class="menu">
         <form METHOD="POST" action="{{route("logout")}}">
             @csrf
             <button class="custom-button">Logout</button>

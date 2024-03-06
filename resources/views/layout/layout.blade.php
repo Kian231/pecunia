@@ -16,6 +16,10 @@
             <a class="geldwijzer" href="/auth"><h1>Geldwijzer</h1></a>
         </div>
     </header>
+    <div class="nav-buttons">
+        <a href="/login" class="custom-button">Login</a>
+        <a href="/register" class="custom-button">Register</a>
+    </div>
 </div>
 @yield('content')
 </body>

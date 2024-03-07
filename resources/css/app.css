@@ -298,3 +298,18 @@ button:hover {
     color: black;
 }
 
+#welcome {
+    color: black;
+}
+
+#title-welcome {
+    font-family: Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+#text-welcome {
+    font-family: Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+}

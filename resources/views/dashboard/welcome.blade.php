@@ -4,22 +4,13 @@
 
 @section("content")
 
-    <div>
-        <div class="boxes2">
-            <div class="boxes">
-                <div class="textbox">
-                    <h2>Textbox</h2>
-                </div>
-                <div class="photobox">
-                    <h2>Photobox</h2>
-                </div>
-            </div>
+   <div id="welcome">
+        <div id="title-welcome">
+            <h1>Welcome at Geldwijzer</h1>
         </div>
-        <div class="centerbox">
-            <div class="examplebox">
-                <h2>Voorbeeldbox</h2>
-            </div>
+        <div id="text-welcome">
+            <h3>Welcome at Geldwijzer, here you can keep track of your finances.</h3>
         </div>
-    </div>
+   </div>
 
 @endsection

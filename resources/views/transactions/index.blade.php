@@ -18,7 +18,7 @@
                 <div class="transactions-btnspace">
                     {{$transaction->title}}
                 </div>
-                @if($transaction->category_title == -1) {{$transaction->category->title}} @endif
+                @if($transaction->category_title == -1) {{$transaction->category->title}}@endif
                 <a href="/transactions/{{$transaction->id}}/edit">
                     <button>Edit</button>
                 </a>

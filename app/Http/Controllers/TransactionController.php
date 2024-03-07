@@ -14,9 +14,9 @@ class TransactionController extends Controller
      */
     public function index()
     {
-        return view('/transactions/index')->with([
+        return view('/transactions/index', view('/dashboard/index')->with([
             'transactions' => auth()->user()->transactions
-            ]);
+            ]));
     }
 
     /**

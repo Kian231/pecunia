@@ -21,7 +21,6 @@ Route::get('/', function () {
     return view('/dashboard/welcome');
 });
 
-
 Route::middleware('auth')->group(function (){
     Route::get('/dashboard', function () {
         return view('/dashboard/index');

@@ -64,6 +64,9 @@ a:link {
     display: flex;
     height: 90px;
     padding: 10px;
+    width: 100vw;
+    align-items: stretch;
+    justify-content: flex-end;
 }
 
 .custom-button {
@@ -281,7 +284,8 @@ button:hover {
 #popup.show {
     display: block;
     left: 30vw;
-    height: 41vh;
+    height: 93vh;
+    width: 45vw;
 }
 
 .help-btn {
@@ -293,3 +297,4 @@ button:hover {
 .createtitle {
     color: black;
 }
+

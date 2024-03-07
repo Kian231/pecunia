@@ -56,9 +56,12 @@
     }
     .dropdown-ls {
      display: flex;
+
     }
     .dropdown-ls > button {
         background-color: #153194;
+        position: relative;
+        top: 50px;
     }
     .dropdown {
         display: flex;
@@ -68,6 +71,12 @@
         align-items: center;
         margin-left: auto;
         margin-right: auto;
+    }
+    #help-icn {
+        position: relative;
+        z-index: 20;
+        margin-top: 7px;
+        top: 55px;
     }
 }
 

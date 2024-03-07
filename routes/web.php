@@ -22,9 +22,7 @@ Route::get('/', function () {
 });
 
 Route::middleware('auth')->group(function (){
-    Route::get('/dashboard', function () {
-        return view('/dashboard/index');
-    })->name("dashboard");
+    Route::get('/dashboard', [\App\Http\Controllers\Dashboard::class,"index"])->name("dashboard");
         Route::resources([
             'categories' => CategoryController::class,
             'savings' => SavingController::class,

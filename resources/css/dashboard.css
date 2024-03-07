@@ -14,3 +14,11 @@ h1 {
 .margin {
     margin: 2vw;
 }
+
+.center2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Verdana, sans-serif;
+    margin-top: -10px;
+}

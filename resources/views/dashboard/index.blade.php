@@ -6,7 +6,9 @@
     <br><br>
     <div>
         <form class="center">
-            <h1>Sort</h1>
+            <div>
+                <h1>Sort</h1>
+            </div>
             <div class="margin">
                 <label for="month">Year:</label>
                 <select>
@@ -19,16 +21,16 @@
             </div>
         </form>
     </div>
-<div style="color: black;">
-    <div class="center">
-        <h1>Current Balance:</h1>
-    </div>
-
-    @foreach($transactions as $transaction)
-        <div>
-            <p class="center">{{$transaction->amount}}</p>
+    <div style="color: black;">
+        <div class="center">
+            <h1>Current Balance:</h1>
         </div>
-    @endforeach
-
-</div>
+        <div>
+            @foreach($transactions as $transaction)
+                <div>
+                    <p class="center2">{{$transaction->amount}}</p>
+                </div>
+            @endforeach
+        </div>
+    </div>
 @endsection

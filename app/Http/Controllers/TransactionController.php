@@ -62,7 +62,8 @@ class TransactionController extends Controller
     {
         return view('transactions.edit')->with([
             "transaction"=> $transaction,
-            ]);
+            'categories' => Category::where('user_id', auth()->id())->get()
+        ]);
     }
 
     /**

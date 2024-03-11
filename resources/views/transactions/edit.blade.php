@@ -1,6 +1,6 @@
 @extends("layout.layout2")
 
-@section("title","Geldwijzer")
+@section("title","Edit Category")
 
 @section("content")
 
@@ -13,7 +13,13 @@
             <input type="text" id="title" name="title" value="{{$transaction->title}}"><br><br>
             <label for="amount">Amount:</label><br>
             <input class="input" type="number" id="amount" name="amount" pattern="[0-9]*" inputmode="numeric" value="{{$transaction->amount}}"><br>
-            <br><input type="submit" value="Update">
+            @foreach($categories as $category)
+                <input type="radio" id="categories" name="categories" value="{{$category->id}}">
+                {{$category-> title}}
+            @endforeach
+            <br>
+            <br>
+            <input type="submit" value="Edit">
         </form>
     </div>
 

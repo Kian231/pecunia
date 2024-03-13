@@ -312,4 +312,5 @@ button:hover {
     font-family: Verdana, sans-serif;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
 }

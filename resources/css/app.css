@@ -313,4 +313,5 @@ button:hover {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
+    padding: 5px;
 }

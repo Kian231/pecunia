@@ -19,9 +19,17 @@ class Dashboard extends Controller
             return $v->created_at->year;
         })->unique();*/
 
+        $yearmonth = $request->get('yearmonth');
+        if ($yearmonth) {
+            $yearmonthArray = explode(" ", $yearmonth);
+            $transactions = auth()->user()->transactions()->whereYear('created_at', $yearmonthArray[0])->whereMonth('created_at', $yearmonthArray[1])->get();
+        } else {
+            $transactions = collect();
+        }
+//        dd($yearmonthArray);
 
         return view('/dashboard/index')->with([
-            'transactions' => auth()->user()->transactions()->whereYear('created_at' , 2024)->whereMonth('created_at', 1)->get(),
+            'transactions' => $transactions,
             'months'  => $months,
         ]);
     }

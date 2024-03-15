@@ -5,18 +5,20 @@
 @section('content')
     <br><br>
     <div>
-        <form class="center">
+        <form class="center" method="get">
             <div>
                 <h1>Sort</h1>
             </div>
             <div class="margin">
                 <label for="month">Year month:</label>
-                <select>
+                <select name="yearmonth">
+                    <option value="" selected></option>
                     @foreach($months as $month)
-                        <option>{{$month}}</option>
+                        <option value="">{{$month}}</option>
                     @endforeach
                 </select>
             </div>
+            <button>Select</button>
         </form>
     </div>
     <div style="color: black;">

@@ -10,13 +10,11 @@
                 <h1>Sort</h1>
             </div>
             <div class="margin">
-                <label for="month">Year:</label>
+                <label for="month">Year month:</label>
                 <select>
-                </select>
-            </div>
-            <div>
-                <label for="year">Month:</label>
-                <select id="year" onchange="this.form.submit()">
+                    @foreach($months as $month)
+                        <option>{{$month}}</option>
+                    @endforeach
                 </select>
             </div>
         </form>

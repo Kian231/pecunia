@@ -37,7 +37,7 @@
             </h2>
         </div>
         </div>
-        <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
+        <img class="help-btn help-icn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
     </div>
     <div class="nav-buttons" id="nav-non-responsive">
         <a href="/dashboard" class="custom-button">Dashboard</a>
@@ -53,7 +53,7 @@
             @csrf
             <button class="custom-button">Logout</button>
         </form>
-        <img class="help-btn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
+        <img class="help-btn help-icn" id="help-icn" src="/plaatjes/icons8-question-mark-50%20(1).png" alt="help-icn">
     </div>
 </div>
 

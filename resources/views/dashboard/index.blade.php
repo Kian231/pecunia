@@ -12,9 +12,9 @@
             <div class="margin">
                 <label for="month">Year month:</label>
                 <select name="yearmonth">
-                    <option value="" selected></option>
+                    <option value=""></option>
                     @foreach($months as $month)
-                        <option value="">{{$month}}</option>
+                        <option value="{{$month}}" @if($month==request('yearmonth')) selected @endif>{{$month}}</option>
                     @endforeach
                 </select>
             </div>
@@ -29,7 +29,7 @@
             <br>
             <div class="center2">
                 <h3>
-                   Total   | € {{collect($transactions)->sum('amount')}}
+                    Total   | € {{collect($transactions)->sum('amount')}}
                 </h3>
             </div>
             <br>

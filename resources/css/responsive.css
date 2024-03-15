@@ -78,6 +78,9 @@
         margin-top: 7px;
         top: 55px;
     }
+    .sitename {
+        display: none;
+    }
 }
 
 @media screen and (min-width: 767px) {

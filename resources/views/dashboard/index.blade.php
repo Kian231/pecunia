@@ -27,16 +27,17 @@
         </div>
         <div>
             <br>
-            @foreach($transactions as $transaction)
-                <div>
-                    <h3 class="center2">€ {{$transaction->amount}}</h3>
-                </div>
-            @endforeach
             <div class="center2">
                 <h3>
                    Total   | € {{collect($transactions)->sum('amount')}}
                 </h3>
             </div>
+            <br>
+            @foreach($transactions as $transaction)
+                <div>
+                    <p class="center2">€ {{$transaction->amount}}</p>
+                </div>
+            @endforeach
         </div>
     </div>
 @endsection

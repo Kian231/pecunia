@@ -1,6 +1,6 @@
 @extends('layout.layout')
 
-@section('title', 'Registreren')
+@section('title', 'Register')
 
 @section('content')
 

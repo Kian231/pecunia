@@ -1,6 +1,6 @@
 @extends('layout.layout2')
 
-@section('title', 'Inloggen')
+@section('title', 'Dashboard')
 
 @section('content')
     <br><br>

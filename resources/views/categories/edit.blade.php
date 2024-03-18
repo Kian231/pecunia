@@ -1,6 +1,6 @@
 @extends("layout.layout2")
 
-@section("title","Geldwijzer")
+@section("title","Edit Category")
 
 @section("content")
     <div class="edit">

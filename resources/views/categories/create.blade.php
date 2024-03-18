@@ -1,6 +1,6 @@
 @extends("layout.layout2")
 
-@section("title","Geldwijzer")
+@section("title","Create Category")
 
 @section("content")
     <div class="edit">
@@ -14,4 +14,5 @@
             <input type="submit" value="Create">
         </form>
     </div>
+
 @endsection

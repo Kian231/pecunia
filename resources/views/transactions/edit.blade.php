@@ -1,6 +1,6 @@
 @extends("layout.layout2")
 
-@section("title","Edit Category")
+@section("title","Edit Transaction")
 
 @section("content")
 

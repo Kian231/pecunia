@@ -12,7 +12,7 @@
 
 <div class="navbar">
     <header class="logo">
-        <a class="geldwijzer" href="/dashboard"><h1>Geldwijzer</h1></a>
+        <a class="geldwijzer" href="/dashboard"><h1>MoneyPointer</h1></a>
     </header>
     <div class="nav-buttons" id="navbar-responsive">
         <div class="dropdown-ls">

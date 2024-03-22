@@ -13,7 +13,7 @@
 <div class="navbar">
     <header class="logo">
         <div class="sitename">
-            <a class="geldwijzer" href="/"><h1>Geldwijzer</h1></a>
+            <a class="geldwijzer" href="/"><h1>MoneyPointer</h1></a>
         </div>
     </header>
     <div class="nav-buttons">

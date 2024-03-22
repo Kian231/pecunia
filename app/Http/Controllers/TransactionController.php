@@ -35,6 +35,11 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
+        $request->validate([
+            'title' => 'required',
+            'amount' => 'required',
+        ]);
+
         $transaction = new Transaction();
         $transaction->user_id = auth()->id();
         $transaction->title = $request->title;
@@ -72,6 +77,10 @@ class TransactionController extends Controller
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
+        $request->validate([
+            'title' => 'required',
+            'amount' => 'required',
+        ]);
 
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;

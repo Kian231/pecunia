@@ -22,5 +22,11 @@
             <input type="submit" value="Edit">
         </form>
     </div>
-
+    @if($errors->all())
+        <div class="errors">
+            @foreach($errors->all() as $error)
+                <p>{{$error}}</p>
+            @endforeach
+        </div>
+    @endif
 @endsection

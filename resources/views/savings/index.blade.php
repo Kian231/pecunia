@@ -20,7 +20,7 @@
                     <div class="saving-columns">
                         <div class="saving-btnspace">
                             {{$saving->title}} | € {{ number_format($saving->amount, 2, ',', '.') }}
-                            | {{$saving->desciption}}
+
                         </div>
                         <div class="saving-btns">
                             <a href="/savings/{{$saving->id}}/edit">

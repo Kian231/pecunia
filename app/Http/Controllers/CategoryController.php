@@ -33,9 +33,13 @@ class CategoryController extends Controller
      */
     public function store(StoreCategoryRequest $request)
     {
+        $request->validate([
+            'title' => 'required',
+        ]);
+
         $category = new category();
         $category->user_id = auth()->id();
-        $category->title = $request->name;
+        $category->title = $request->title;
         $category->save();
         return redirect('/categories');
     }
@@ -63,6 +67,10 @@ class CategoryController extends Controller
      */
     public function update(UpdateCategoryRequest $request, category $category)
     {
+        $request->validate([
+            'title' => 'required',
+        ]);
+
         $category->title = $request->title;
         $category->save();
         return redirect('/categories');

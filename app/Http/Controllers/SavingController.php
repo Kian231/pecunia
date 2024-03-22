@@ -37,11 +37,13 @@ class SavingController extends Controller
         $request->validate([
             'title' => 'required',
             'description' => 'required',
+            'amount' => 'required',
         ]);
 
         $saving = new Saving();
         $saving->title = $request->title;
-        $saving->description = $request->description;
+        $saving->desciption = $request->description;
+        $saving->amount = $request->amount;
         $saving->user_id = auth()->id();
         $saving->save();
         return redirect('/savings');
@@ -71,7 +73,8 @@ class SavingController extends Controller
     public function update(UpdateSavingRequest $request, Saving $saving)
     {
         $saving->title = $request->title;
-        $saving->description = number_format($request->description, 2);
+        $saving->description = ($request->description);
+        $saving->amount = number_format($request->amount, 2);
         $saving->save();
         //dd($request->members);
         return redirect('/savings');

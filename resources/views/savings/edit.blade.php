@@ -10,9 +10,11 @@
             @csrf
             @method("put")
             <label for="name">Name:</label><br>
-            <input type="text" id="title" name="title" value="{{$saving->title}}"><br><br>
+            <input type="text" id="title" name="title" value="{{$saving->title}}"><br>
+            <label for="description" id="description" name="description">Description:</label><br>
+            <input type="text" id="description" name="description" value="{{$saving->description}}"><br>
             <label for="amount">Budget:</label><br>
-            <input class="input" type="number" id="description" name="description" pattern="[0-9]*" inputmode="numeric" value="{{$saving->description}}"><br>
+            <input class="input" type="number" id="amount" name="amount" step="0.01" value="{{$saving->amount}}"><br>
             <br><input type="submit" value="Update">
         </form>
 

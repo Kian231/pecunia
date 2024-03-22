@@ -42,7 +42,7 @@ class SavingController extends Controller
 
         $saving = new Saving();
         $saving->title = $request->title;
-        $saving->desciption = $request->description;
+        $saving->description = $request->description;
         $saving->amount = $request->amount;
         $saving->user_id = auth()->id();
         $saving->save();

@@ -13,7 +13,7 @@
             <label for="budget">Description:</label><br>
             <input class="input" id="description" name="description"><br>
             <label for="amount">Amount:</label><br>
-            <input class="input" type="number" id="amount" name="amount" pattern="[0-9]*" inputmode="numeric"><br>
+            <input class="input" type="number" id="amount" name="amount" step="0.01"><br>
             <input type="submit" value="Create">
         </form>
     </div>

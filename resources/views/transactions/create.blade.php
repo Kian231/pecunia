@@ -13,7 +13,7 @@
             <label for="name">Name:</label><br>
             <input type="text" id="title" name="title" value=""><br>
             <label for="amount">Cost:</label><br>
-            <input class="input" type="number" id="amount" name="amount" pattern="[0-9]*" inputmode="numeric">
+            <input class="input" type="number" id="amount" name="amount" step="0.01">
             <br>
             @foreach($categories as $category)
                 <input type="radio" id="categories" name="categories" value="{{$category->id}}">

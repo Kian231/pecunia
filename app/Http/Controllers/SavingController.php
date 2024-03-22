@@ -74,7 +74,7 @@ class SavingController extends Controller
     {
         $saving->title = $request->title;
         $saving->description = ($request->description);
-        $saving->amount = number_format($request->amount, 2);
+        $saving->amount = $request->amount;
         $saving->save();
         //dd($request->members);
         return redirect('/savings');

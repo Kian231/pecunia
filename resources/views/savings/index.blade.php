@@ -25,7 +25,7 @@
                             <a href="/savings/{{$saving->id}}/edit">
                                 <button>Edit</button>
                             </a>
-                            <form action="/savings/{{$saving->id}}" method="post">
+                            <form actio n="/savings/{{$saving->id}}" method="post">
                                 @csrf
                                 @method('delete')
                                 <button type="submit">Delete</button>

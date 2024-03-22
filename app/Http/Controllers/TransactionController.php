@@ -74,16 +74,23 @@ class TransactionController extends Controller
     {
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
-        $transaction->save();
+        if ($transaction->user_id === auth()->user())
+            $transaction->save();
         return redirect('/transactions');
     }
+
+
+
+
 
     /**
      * Remove the specified resource from storage.
      */
     public function destroy(Transaction $transaction)
     {
-        $transaction->delete();
+        if ($transaction->user_id === auth()->id()) {
+            $transaction->delete();
+        }
         return redirect('/transactions');
     }
 }

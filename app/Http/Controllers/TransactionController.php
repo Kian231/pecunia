@@ -72,9 +72,10 @@ class TransactionController extends Controller
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
+
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
-        if ($transaction->user_id === auth()->user())
+        if ($transaction->user_id === auth()->user()->id)
             $transaction->save();
         return redirect('/transactions');
     }

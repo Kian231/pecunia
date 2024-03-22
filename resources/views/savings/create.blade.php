@@ -10,8 +10,10 @@
             @csrf
             <label for="name">Name:</label><br>
             <input type="text" id="title" name="title" value=""><br><br>
-            <label for="budget">Budget:</label><br>
-            <input class="input" type="number" id="description" name="description" pattern="[0-9]*" inputmode="numeric"><br>
+            <label for="budget">Description:</label><br>
+            <input class="input" id="description" name="description"><br>
+            <label for="amount">Amount:</label><br>
+            <input class="input" type="number" id="amount" name="amount" pattern="[0-9]*" inputmode="numeric"><br>
             <input type="submit" value="Create">
         </form>
     </div>

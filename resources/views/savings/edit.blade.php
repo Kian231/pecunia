@@ -17,8 +17,13 @@
             <input class="input" type="number" id="amount" name="amount" step="0.01" value="{{$saving->amount}}"><br>
             <br><input type="submit" value="Update">
         </form>
-
     </div>
-
+    @if($errors->all())
+        <div class="errors">
+            @foreach($errors->all() as $error)
+                <p>{{$error}}</p>
+            @endforeach
+        </div>
+    @endif
 @endsection
 

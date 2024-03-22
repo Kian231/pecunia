@@ -9,7 +9,7 @@
         <form action="{{route('savings.store')}}" method="post">
             @csrf
             <label for="name">Name:</label><br>
-            <input type="text" id="title" name="title" value=""><br><br>
+            <input type="text" id="title" name="title" value=""><br>
             <label for="budget">Description:</label><br>
             <input class="input" id="description" name="description"><br>
             <label for="amount">Amount:</label><br>

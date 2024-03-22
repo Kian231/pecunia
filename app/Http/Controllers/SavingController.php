@@ -72,6 +72,12 @@ class SavingController extends Controller
      */
     public function update(UpdateSavingRequest $request, Saving $saving)
     {
+        $request->validate([
+            'title' => 'required' ,
+            'description' => 'required',
+            'amount' => 'required',
+        ]);
+
         $saving->title = $request->title;
         $saving->description = ($request->description);
         $saving->amount = $request->amount;

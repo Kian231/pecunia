@@ -32,6 +32,9 @@
                     Total   | € {{collect($transactions)->sum('amount')}}
                 </h3>
             </div>
+            <div class="center2">
+                
+            </div>
             <br>
             @foreach($transactions as $transaction)
                 <div>

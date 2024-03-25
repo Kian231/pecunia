@@ -38,6 +38,7 @@ class TransactionController extends Controller
         $request->validate([
             'title' => 'required',
             'amount' => 'required',
+            'category' => 'required',
         ]);
 
         $transaction = new Transaction();

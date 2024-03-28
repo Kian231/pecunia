@@ -36,7 +36,7 @@ class Dashboard extends Controller
         return view('/dashboard/index')->with([
             'transactions' => $transactions,
             'months'  => $months,
-            'categories'  => Category::all(),
+            'categories'  => $category,
         ]);
     }
 

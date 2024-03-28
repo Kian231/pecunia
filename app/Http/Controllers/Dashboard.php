@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Category;
 use App\Models\Transaction;
 use Illuminate\Http\Request;
 
@@ -14,23 +15,28 @@ class Dashboard extends Controller
             return $v->created_at->year . ' ' . $v->created_at->month;
         })->unique();
 
-        /*$d = auth()->user()->transactions;
-        $year = $d->map(function ($v) {
-            return $v->created_at->year;
-        })->unique();*/
-
+        $transactions = collect();
         $yearmonth = $request->get('yearmonth');
-        if ($yearmonth) {
-            $yearmonthArray = explode(" ", $yearmonth);
-            $transactions = auth()->user()->transactions()->whereYear('created_at', $yearmonthArray[0])->whereMonth('created_at', $yearmonthArray[1])->get();
-        } else {
-            $transactions = collect();
+        $category = $request->get('category');
+
+        if ($yearmonth || $category) {
+            $transactions = auth()->user()->transactions();
+            if ($yearmonth) {
+                $yearmonthArray = explode(" ", $yearmonth);
+                $transactions = $transactions->whereYear('created_at', $yearmonthArray[0])->whereMonth('created_at', $yearmonthArray[1]);
+            }
+
+            if ($category) {
+                $transactions = $transactions->where('category_id', $category);
+            }
+
+            $transactions = $transactions->get();
         }
-//        dd($yearmonthArray);
 
         return view('/dashboard/index')->with([
             'transactions' => $transactions,
             'months'  => $months,
+            'categories'  => Category::all(),
         ]);
     }
 

@@ -22,7 +22,9 @@ class StoreTransactionRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            'title' => 'required',
+            'amount' => 'required',
+            'categories' => 'required',
         ];
     }
 }

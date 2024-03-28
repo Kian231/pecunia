@@ -35,21 +35,13 @@ class TransactionController extends Controller
      */
     public function store(StoreTransactionRequest $request)
     {
-        $request->validate([
-            'title' => 'required',
-            'amount' => 'required',
-            'categories' => 'required',
-        ]);
+
 
         $transaction = new Transaction();
         $transaction->user_id = auth()->id();
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
-        if($request->categories != null) {
-            $transaction->category_id = $request->categories;
-        } else {
-            $transaction->category_id = -1;
-        }
+        $transaction->category_id = $request->categories;
         $transaction->save();
         return redirect('/transactions');
     }
@@ -78,13 +70,9 @@ class TransactionController extends Controller
      */
     public function update(UpdateTransactionRequest $request, Transaction $transaction)
     {
-        $request->validate([
-            'title' => 'required',
-            'amount' => 'required',
-        ]);
-
         $transaction->title = $request->title;
         $transaction->amount = $request->amount;
+        $transaction->category_id = $request->categories;
         if ($transaction->user_id === auth()->user()->id)
             $transaction->save();
         return redirect('/transactions');

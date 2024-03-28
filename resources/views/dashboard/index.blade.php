@@ -18,6 +18,15 @@
                     @endforeach
                 </select>
             </div>
+            <div class="margin">
+                <label for="month">Category:</label>
+                <select name="category">
+                    <option value=""></option>
+                    @foreach($categories as $category)
+                        <option value="{{$category->id}}" @if($category==request('$categories')) selected @endif>{{$category->title}}</option>
+                    @endforeach
+                </select>
+            </div>
             <button>Select</button>
         </form>
     </div>
@@ -33,14 +42,9 @@
                 </h3>
             </div>
             <div class="center2">
-                
             </div>
             <br>
-            @foreach($transactions as $transaction)
-                <div>
-                    <p class="center2">€ {{$transaction->amount}}</p>
-                </div>
-            @endforeach
+
         </div>
     </div>
 @endsection

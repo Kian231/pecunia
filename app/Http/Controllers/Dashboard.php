@@ -10,14 +10,14 @@ class Dashboard extends Controller
 {
     public function index(Request $request)
     {
-        $d = auth()->user()->transactions;
+            $d = auth()->user()->transactions;
+            $category = auth()->user()->category;
         $months = $d->map(function ($v) {
             return $v->created_at->year . ' ' . $v->created_at->month;
         })->unique();
 
         $transactions = collect();
         $yearmonth = $request->get('yearmonth');
-        $category = $request->get('category');
 
         if ($yearmonth || $category) {
             $transactions = auth()->user()->transactions();

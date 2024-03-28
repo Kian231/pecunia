@@ -22,9 +22,11 @@
                 <label for="month">Category:</label>
                 <select name="category">
                     <option value=""></option>
-                    @foreach($categories as $category)
-                        <option value="{{$category->id}}" @if($category==request('$categories')) selected @endif>{{$category->title}}</option>
-                    @endforeach
+                    @isset($categories)
+                        @foreach($categories as $category)
+                            <option value="{{$category->id}}" @if($category->id==request('category')) selected @endif>{{$category->title}}</option>
+                        @endforeach
+                    @endisset
                 </select>
             </div>
             <button>Select</button>

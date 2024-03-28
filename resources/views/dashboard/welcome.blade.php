@@ -1,6 +1,6 @@
 @extends("layout.layout")
 
-@section("title","Geldwijzer")
+@section("title","Money Pointer")
 
 @section("content")
 
